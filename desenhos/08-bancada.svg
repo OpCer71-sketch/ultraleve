@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470">
+<rect x="0.0" y="0.0" width="1000.0" height="470.0" fill="#fff" stroke="none" stroke-width="2" rx="0"/>
+<text x="20.0" y="30.0" font-size="18" text-anchor="start" fill="#222" font-weight="bold" font-family="DejaVu Sans,Arial,sans-serif">8. Ensaio do motor e da tração estática</text>
+<text x="20.0" y="456.0" font-size="12" text-anchor="start" fill="#a33" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">Área isolada: ninguém no plano da hélice nem a menos de 15 m dela. Corte de ignição na mão do operador.</text>
+<line x1="40.0" y1="390.0" x2="960.0" y2="390.0" stroke="#8a6d3b" stroke-width="3" stroke-dasharray=""/>
+<rect x="330.0" y="310.0" width="260.0" height="24.0" fill="#aaa" stroke="#222" stroke-width="2" rx="0"/>
+<circle cx="370.0" cy="352.0" r="20.0" fill="#eee" stroke="#222" stroke-width="2"/>
+<circle cx="550.0" cy="352.0" r="20.0" fill="#eee" stroke="#222" stroke-width="2"/>
+<line x1="370.0" y1="334.0" x2="370.0" y2="352.0" stroke="#222" stroke-width="2" stroke-dasharray=""/>
+<line x1="550.0" y1="334.0" x2="550.0" y2="352.0" stroke="#222" stroke-width="2" stroke-dasharray=""/>
+<rect x="400.0" y="200.0" width="130.0" height="110.0" fill="#e3e3e3" stroke="#222" stroke-width="2" rx="6"/>
+<text x="465.0" y="260.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">motor completo</text>
+<rect x="350.0" y="215.0" width="50.0" height="16.0" fill="#777" stroke="#222" stroke-width="2" rx="0"/>
+<polygon points="345.0,80.0 353.0,223.0 345.0,366.0 337.0,223.0" fill="#b98a4a" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<line x1="330.0" y1="223.0" x2="230.0" y2="223.0" stroke="#c22" stroke-width="4" stroke-dasharray=""/>
+<polygon points="230.0,223.0 239.0,227.0 239.0,219.0" fill="#c22" stroke="#c22" stroke-width="1" stroke-linejoin="round"/>
+<text x="260.0" y="210.0" font-size="13" text-anchor="middle" fill="#c22" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">tração</text>
+<line x1="590.0" y1="322.0" x2="690.0" y2="322.0" stroke="#333" stroke-width="3" stroke-dasharray=""/>
+<rect x="690.0" y="300.0" width="90.0" height="44.0" fill="#cfe3cf" stroke="#222" stroke-width="2" rx="0"/>
+<text x="735.0" y="327.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">balança</text>
+<line x1="780.0" y1="322.0" x2="870.0" y2="322.0" stroke="#333" stroke-width="3" stroke-dasharray=""/>
+<rect x="870.0" y="240.0" width="26.0" height="150.0" fill="#999" stroke="#222" stroke-width="2" rx="0"/>
+<text x="883.0" y="228.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">poste ou trator</text>
+<text x="500.0" y="415.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">carrinho livre, piso nivelado, corrente de segurança frouxa em paralelo com a balança</text>
+<text x="560.0" y="110.0" font-size="15" text-anchor="start" fill="#222" font-weight="bold" font-family="DejaVu Sans,Arial,sans-serif">meta: 101 kgf   |   mínimo aceitável: 91 kgf</text>
+<text x="560.0" y="135.0" font-size="12" text-anchor="start" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">motor quente, rotação máxima, vento calmo</text>
+</svg>

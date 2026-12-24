@@ -1,0 +1,90 @@
+
+==== 0. VALIDACAO DO MODELO com o Legal Eagle original (publicado: 227 kg, 9,9 m2, 22 kW, subida 1,5 m/s)
+  modelo calibrado, helice direta (rend. 0,47): 1.6 m/s a 66 km/h
+  estol LE XL a 261 kg: publicado 43 km/h exigiria CLmax 2.56; com CLmax 1.45: 58 km/h (usar este)
+
+==== 1. ORCAMENTO DE PESO
+  asa 8.00 x 1.397 m, 11.18 m2, alongamento 5.73; peso maximo 261 kg
+  celula sem motor 72 kg + margem 4 kg; piloto 100; equipamento 5; combustivel cheio 19 L = 14 kg
+  LIMITE p/ grupo motopropulsor: 66 kg (tanque cheio), 72 kg (10 L)
+
+==== 2. OPCOES DE MOTOR (redutor + helice 1,60 m, rend. 0,55 subida / 0,60 nivelado)
+  Honda NX4 Falcon 400: motopropulsor 61 kg, vazio 137 kg, decolagem 256 kg OK
+    nivel do mar 15C  estol 57 | subida 1.8 m/s a 66 | max 88 km/h | corrida 88 m, ate 15 m de altura 240 m
+    nivel do mar 35C  estol 59 | subida 1.4 m/s a 68 | max 86 km/h | corrida 110 m, ate 15 m de altura 319 m
+    300 m 30C         estol 60 | subida 1.2 m/s a 69 | max 86 km/h | corrida 118 m, ate 15 m de altura 350 m
+    800 m 30C         estol 62 | subida 0.9 m/s a 71 | max 83 km/h | corrida 146 m, ate 15 m de altura 490 m
+  Suzuki GS500: motopropulsor 76 kg, vazio 152 kg, decolagem 271 kg ACIMA DO PESO MAXIMO
+    nivel do mar 15C  estol 59 | subida 3.0 m/s a 68 | max 99 km/h | corrida 70 m, ate 15 m de altura 164 m
+    nivel do mar 35C  estol 61 | subida 2.5 m/s a 70 | max 98 km/h | corrida 87 m, ate 15 m de altura 205 m
+    300 m 30C         estol 62 | subida 2.3 m/s a 71 | max 97 km/h | corrida 92 m, ate 15 m de altura 219 m
+    800 m 30C         estol 63 | subida 1.9 m/s a 73 | max 95 km/h | corrida 112 m, ate 15 m de altura 275 m
+  250 cc (Twister/Fazer): motopropulsor 50 kg, vazio 126 kg, decolagem 245 kg OK
+    nivel do mar 15C  estol 56 | subida 0.7 m/s a 64 | max 72 km/h | corrida 125 m, ate 15 m de altura 505 m
+    nivel do mar 35C  estol 58 | subida 0.3 m/s a 67 | max 68 km/h | corrida 162 m, ate 15 m de altura 959 m
+    300 m 30C         estol 58 | subida 0.2 m/s a 67 | max 67 km/h | corrida 176 m, ate 15 m de altura 1307 m
+    800 m 30C         estol 60 | subida -0.1 m/s a 69 | max 58 km/h | corrida nao decola com margem
+
+==== 3. TODOS OS CALCULOS SEGUINTES: Falcon a 261 kg
+  tracao estatica estimada 987 N = 101 kgf; minimo aceitavel no ensaio 91 kgf
+  300 m 30C, terra batida: corrida 110 m, 15 m de altura 366 m, pista x1,5 = 549 m
+  300 m 30C, terra fofa/grama: corrida 125 m, 15 m de altura 381 m, pista x1,5 = 572 m
+  300 m 30C, grama alta/terra mole: corrida 153 m, 15 m de altura 409 m, pista x1,5 = 614 m
+  planeio sem motor (helice parada piora ~20%): 6.3:1 a 67 km/h; razao minima 2.7 m/s a 58 km/h; de 100 m, com a penalidade, alcanca ~504 m
+  cruzeiro 75 km/h: 14.4 kW, 7.0 L/h, autonomia 2.1 h com 30 min de reserva
+  cruzeiro 80 km/h: 16.0 kW, 7.8 L/h, autonomia 1.8 h com 30 min de reserva
+  cruzeiro 85 km/h: 17.8 kW, 8.6 L/h, autonomia 1.6 h com 30 min de reserva
+
+==== 4. DIAGRAMA V-n (limite +4/-2; ultimo x1,5)
+  VS 58  VS(-) ~73  VA 116 km/h (p/ 4 g)  VNE 129 km/h (80 mph, LE original)
+  rajada 7,5 m/s a 85 km/h: n = 2.0 / -0.0
+  rajada 7,5 m/s a 105 km/h: n = 2.3 / -0.3
+  rajada 7,5 m/s a 129 km/h: n = 2.5 / -0.5
+
+==== 5. CARGAS NA ASA E NOS MONTANTES
+  n=+4, montante a 2.0 m da raiz: M no ponto 2285 N.m/lado, forca axial total nos montantes 8620 N (879 kgf)/lado, compressao na longarina 7310 N
+  n=+4, montante a 2.2 m da raiz: M no ponto 1851 N.m/lado, forca axial total nos montantes 8407 N (857 kgf)/lado, compressao na longarina 7310 N
+  n=+4, montante a 2.4 m da raiz: M no ponto 1462 N.m/lado, forca axial total nos montantes 8242 N (840 kgf)/lado, compressao na longarina 7310 N
+  n=+6, montante a 2.0 m da raiz: M no ponto 3427 N.m/lado, forca axial total nos montantes 12930 N (1318 kgf)/lado, compressao na longarina 10964 N
+  n=+6, montante a 2.2 m da raiz: M no ponto 2776 N.m/lado, forca axial total nos montantes 12611 N (1285 kgf)/lado, compressao na longarina 10964 N
+  n=+6, montante a 2.4 m da raiz: M no ponto 2194 N.m/lado, forca axial total nos montantes 12362 N (1260 kgf)/lado, compressao na longarina 10964 N
+  n=-2, montante a 2.0 m da raiz: M no ponto -1142 N.m/lado, forca axial total nos montantes -4310 N (-439 kgf)/lado, compressao na longarina -3655 N
+  n=-2, montante a 2.2 m da raiz: M no ponto -925 N.m/lado, forca axial total nos montantes -4204 N (-428 kgf)/lado, compressao na longarina -3655 N
+  n=-2, montante a 2.4 m da raiz: M no ponto -731 N.m/lado, forca axial total nos montantes -4121 N (-420 kgf)/lado, compressao na longarina -3655 N
+  n=-3, montante a 2.0 m da raiz: M no ponto -1714 N.m/lado, forca axial total nos montantes -6465 N (-659 kgf)/lado, compressao na longarina -5482 N
+  n=-3, montante a 2.2 m da raiz: M no ponto -1388 N.m/lado, forca axial total nos montantes -6305 N (-643 kgf)/lado, compressao na longarina -5482 N
+  n=-3, montante a 2.4 m da raiz: M no ponto -1097 N.m/lado, forca axial total nos montantes -6181 N (-630 kgf)/lado, compressao na longarina -5482 N
+  montante dianteiro (65% H) em -3 g ultimo: 4098 N de compressao, comprimento 2.53 m
+    tubo 6061-T6 38.1x1.65: Euler sem contramontante 3340 N, com contramontante no meio 13358 N
+    tubo 6061-T6 44.5x1.65: Euler sem contramontante 5423 N, com contramontante no meio 21690 N
+    tubo 6061-T6 50.8x1.65: Euler sem contramontante 8180 N, com contramontante no meio 32721 N
+
+==== 6. ENSAIO ESTATICO (asa invertida, sacos de areia)
+  n=2: sacos 438 kg no total, 219 kg por painel
+  n=3: sacos 670 kg no total, 335 kg por painel
+  n=4: sacos 903 kg no total, 452 kg por painel
+  n=6: sacos 1369 kg no total, 684 kg por painel
+  n=4, faixas de 0.50 m da raiz p/ ponta (kg): 64, 63, 62, 60, 58, 54, 49, 41
+  n=6, faixas de 0.50 m da raiz p/ ponta (kg): 97, 96, 94, 92, 88, 82, 74, 62
+
+==== 7. REDUCAO (relacoes da Falcon NAO confirmadas: medir girando o motor)
+  4a, 15/15: 2.99:1 -> helice 2009 rpm a 6000; ponta 168 m/s
+  4a, 16/15: 2.80:1 -> helice 2143 rpm a 6000; ponta 180 m/s
+  5a, 15/17: 2.70:1 -> helice 2226 rpm a 6000; ponta 187 m/s
+  5a, 15/18: 2.85:1 -> helice 2103 rpm a 6000; ponta 176 m/s
+  torque medio na helice 86 N.m; pico H x3 = 257 N.m; pinhao 17 dentes D 86.4 mm; corrente: 1986 N medio, 5958 N pico
+  eixo 30 mm: M corrente 298, M giroscopico 183 N.m, tensao equivalente 156 MPa (x1,8 no rasgo/rebaixo = 281)
+  rolamento 6206 (C 19,5 kN), carga ~2780 N: L10 2583 h
+
+==== 8. CENTRO DE GRAVIDADE (da frente p/ tras, % da corda)
+  braco necessario do grupo motopropulsor p/ CG a 27%: -0.94 m (a frente do bordo de ataque)
+  piloto 100 kg, 19 L: 256 kg, CG 0.377 m = 27.0%
+  piloto 100 kg, 2 L: 243 kg, CG 0.371 m = 26.5%
+  piloto 70 kg, 19 L: 226 kg, CG 0.332 m = 23.7%
+  piloto 70 kg, 2 L: 213 kg, CG 0.322 m = 23.0%
+  piloto 55 kg, 2 L: 198 kg, CG 0.292 m = 20.9%
+  cada 1 kg a mais no motor desloca o CG -0.37% da corda
+
+==== 9. BERCO DO MOTOR E TREM
+  berco (61 kg), cargas ultimas: vertical 6 g 3590 N; lateral 2 g 1197 N; frontal 9 g 5386 N; tracao x1,5 1480 N; torque 386 N.m
+  trem: toque a 1,5 m/s = 293 J; curso p/ 3 g com eficiencia 0,5: 98 mm; carga por roda a 3 g 3838 N

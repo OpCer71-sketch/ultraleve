@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480">
+<rect x="0.0" y="0.0" width="1000.0" height="480.0" fill="#fff" stroke="none" stroke-width="2" rx="0"/>
+<text x="20.0" y="30.0" font-size="18" text-anchor="start" fill="#222" font-weight="bold" font-family="DejaVu Sans,Arial,sans-serif">5. Sistema de combustível por gravidade</text>
+<text x="20.0" y="466.0" font-size="12" text-anchor="start" fill="#a33" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">Fundo do tanque no mínimo 25 cm acima da cuba do carburador com o nariz 15° para cima. Conferir por ensaio de vazão.</text>
+<rect x="60.0" y="80.0" width="240.0" height="110.0" fill="#eef3f9" stroke="#222" stroke-width="2" rx="6"/>
+<text x="180.0" y="124.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">TANQUE PLÁSTICO</text>
+<text x="180.0" y="140.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">até 19 L, com respiro</text>
+<text x="180.0" y="156.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">e tela no bocal</text>
+<line x1="180.0" y1="190.0" x2="180.0" y2="250.0" stroke="#b80" stroke-width="5" stroke-dasharray=""/>
+<rect x="90.0" y="250.0" width="180.0" height="46.0" fill="#eef3f9" stroke="#222" stroke-width="2" rx="6"/>
+<text x="180.0" y="270.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">TORNEIRA de corte</text>
+<text x="180.0" y="286.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">ao alcance do piloto</text>
+<line x1="270.0" y1="273.0" x2="340.0" y2="273.0" stroke="#b80" stroke-width="5" stroke-dasharray=""/>
+<rect x="340.0" y="245.0" width="130.0" height="56.0" fill="#eef3f9" stroke="#222" stroke-width="2" rx="6"/>
+<text x="405.0" y="270.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">FILTRO</text>
+<text x="405.0" y="286.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">transparente</text>
+<line x1="470.0" y1="273.0" x2="540.0" y2="273.0" stroke="#b80" stroke-width="5" stroke-dasharray=""/>
+<rect x="540.0" y="245.0" width="120.0" height="56.0" fill="#eef3f9" stroke="#222" stroke-width="2" rx="6"/>
+<text x="600.0" y="270.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">parede de fogo</text>
+<text x="600.0" y="286.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">(passa-chapa)</text>
+<line x1="660.0" y1="273.0" x2="730.0" y2="273.0" stroke="#b80" stroke-width="5" stroke-dasharray=""/>
+<rect x="730.0" y="245.0" width="180.0" height="56.0" fill="#eef3f9" stroke="#222" stroke-width="2" rx="6"/>
+<text x="820.0" y="270.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">CARBURADOR</text>
+<text x="820.0" y="286.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">sem bomba</text>
+<line x1="405.0" y1="301.0" x2="405.0" y2="350.0" stroke="#b80" stroke-width="5" stroke-dasharray=""/>
+<rect x="320.0" y="350.0" width="170.0" height="46.0" fill="#eef3f9" stroke="#222" stroke-width="2" rx="6"/>
+<text x="405.0" y="370.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">DRENO no ponto</text>
+<text x="405.0" y="386.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">mais baixo</text>
+<rect x="730.0" y="120.0" width="180.0" height="60.0" fill="#eef3f9" stroke="#222" stroke-width="2" rx="6"/>
+<text x="820.0" y="147.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">CAIXA DE AR QUENTE</text>
+<text x="820.0" y="163.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">abraça o escape</text>
+<line x1="820.0" y1="180.0" x2="820.0" y2="243.0" stroke="#c22" stroke-width="3" stroke-dasharray=""/>
+<polygon points="820.0,243.0 824.0,234.0 816.0,234.0" fill="#c22" stroke="#c22" stroke-width="1" stroke-linejoin="round"/>
+<text x="700.0" y="335.0" font-size="12" text-anchor="start" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">mangueira nova 5/16" (SAE 30R7 ou melhor),</text>
+<text x="700.0" y="353.0" font-size="12" text-anchor="start" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">abraçadeiras novas, protegida do escape</text>
+<line x1="370.0" y1="100.0" x2="305.0" y2="100.0" stroke="#1560a8" stroke-width="2" stroke-dasharray=""/>
+<polygon points="305.0,100.0 314.0,104.0 314.0,96.0" fill="#1560a8" stroke="#1560a8" stroke-width="1" stroke-linejoin="round"/>
+<text x="378.0" y="105.0" font-size="12" text-anchor="start" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">respiro para fora, longe do escape</text>
+</svg>
