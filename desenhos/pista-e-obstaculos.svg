@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 430">
+<rect x="0.0" y="0.0" width="1000.0" height="430.0" fill="#fff" stroke="none" stroke-width="2" rx="0"/>
+<text x="20.0" y="30.0" font-size="18" text-anchor="start" fill="#222" font-weight="bold" font-family="DejaVu Sans,Arial,sans-serif">Pista: até que altura pode haver obstáculo</text>
+<text x="20.0" y="416.0" font-size="12" text-anchor="start" fill="#a33" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">Calculado a 900 m, 30 °C, 309 kg, sem vento, com o obstáculo limitado à metade da altura do avião.</text>
+<line x1="40.0" y1="340.0" x2="980.0" y2="340.0" stroke="#8a6d3b" stroke-width="3" stroke-dasharray=""/>
+<rect x="60.0" y="340.0" width="174.0" height="10.0" fill="#c9a26b" stroke="#222" stroke-width="2" rx="0"/>
+<text x="147.0" y="368.0" font-size="12.5" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">pista 600 m</text>
+<polyline points="106.1,340.0 168.8,323.5 205.0,313.6 350.0,275.1 640.0,198.1 930.0,121.1" fill="none" stroke="#1560a8" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="168.8,340.0 168.8,332.3 205.0,326.8 350.0,307.0 640.0,268.5 930.0,230.0 930.0,340.0" fill="#f6ddd6" stroke="#b8402a" stroke-width="2" stroke-linejoin="round"/>
+<line x1="205.0" y1="340.0" x2="205.0" y2="313.6" stroke="#888" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="201.0" y="305.6" font-size="13" text-anchor="end" fill="#1560a8" font-weight="bold" font-family="DejaVu Sans,Arial,sans-serif">24 m</text>
+<text x="200.0" y="344.8" font-size="12.5" text-anchor="end" fill="#b8402a" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">12 m</text>
+<text x="205.0" y="360.0" font-size="12.5" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">500 m</text>
+<line x1="350.0" y1="340.0" x2="350.0" y2="275.1" stroke="#888" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="346.0" y="267.1" font-size="13" text-anchor="end" fill="#1560a8" font-weight="bold" font-family="DejaVu Sans,Arial,sans-serif">59 m</text>
+<text x="345.0" y="325.0" font-size="12.5" text-anchor="end" fill="#b8402a" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">30 m</text>
+<text x="350.0" y="360.0" font-size="12.5" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">1000 m</text>
+<line x1="640.0" y1="340.0" x2="640.0" y2="198.1" stroke="#888" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="636.0" y="190.1" font-size="13" text-anchor="end" fill="#1560a8" font-weight="bold" font-family="DejaVu Sans,Arial,sans-serif">129 m</text>
+<text x="635.0" y="286.5" font-size="12.5" text-anchor="end" fill="#b8402a" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">65 m</text>
+<text x="640.0" y="360.0" font-size="12.5" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">2000 m</text>
+<line x1="930.0" y1="340.0" x2="930.0" y2="121.1" stroke="#888" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="926.0" y="113.1" font-size="13" text-anchor="end" fill="#1560a8" font-weight="bold" font-family="DejaVu Sans,Arial,sans-serif">199 m</text>
+<text x="925.0" y="248.0" font-size="12.5" text-anchor="end" fill="#b8402a" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">100 m</text>
+<text x="930.0" y="360.0" font-size="12.5" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">3000 m</text>
+<text x="120.0" y="95.0" font-size="13" text-anchor="start" fill="#1560a8" font-weight="bold" font-family="DejaVu Sans,Arial,sans-serif">azul: altura do avião</text>
+<text x="120.0" y="117.0" font-size="13" text-anchor="start" fill="#b8402a" font-weight="bold" font-family="DejaVu Sans,Arial,sans-serif">vermelho: obstáculo máximo aceito</text>
+<text x="500.0" y="395.0" font-size="12.5" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">distância contada do início da corrida</text>
+</svg>

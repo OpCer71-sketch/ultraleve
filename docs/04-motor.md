@@ -1,4 +1,4 @@
-# Motor VW 1835
+# Motor
 
 ## 1. Por que este motor
 
@@ -6,9 +6,9 @@
 - É arrefecido a ar, comum em desmanche no Brasil e com peças novas à venda.
 - Gira a hélice diretamente. Sem corrente, sem câmbio, sem redução.
 
-**Os planos do avião e o vídeo do motor mandam.** Segundo o fabricante, os planos cobrem os cilindros de 92 mm, o carburador, o aquecimento, o escape, o alternador e a fixação. Este documento ajuda na compra e no recondicionamento no Brasil.
+**Os planos do avião e o vídeo do motor mandam.** Segundo o fabricante, os planos cobrem os cilindros de 92 mm, o carburador, o aquecimento, o escape, o alternador e a fixação. Este documento explica o serviço para quem nunca montou um motor. O que conferir no desmanche está no [documento 03](03-materiais-e-compras.md).
 
-![](../desenhos/02-motor-vw.svg)
+![](../desenhos/motor.svg)
 
 ## 2. Qual comprar
 
@@ -37,16 +37,23 @@ Procure uma retífica com experiência em VW a ar e entregue estas tarefas por e
 5. Igualar o volume das câmaras. Taxa de compressão conforme os planos.
 6. Devolver relatório com todas as medidas.
 
-## 4. Montagem
+## 4. Montagem, passo a passo
 
-| Verificação | Como |
-|---|---|
-| Folga axial do virabrequim | Relógio comparador, no valor do manual VW |
-| Folga das bronzinas | Plastigage em todas |
-| Torques | Manual VW e planos, com torquímetro aferido |
-| Vedação de cilindros e cárter | Superfícies limpas, sem excesso de selante |
-| Folga das válvulas | A frio, no valor dos planos |
-| Girar à mão | Liso nas duas voltas completas, com compressão igual |
+Monte com um mecânico de VW a ar ao lado e o manual de serviço aberto. Bancada limpa, pano sem fiapo, óleo de montagem em tudo que gira.
+
+1. **Conferir a usinagem.** Compare o relatório da retífica com os limites do manual. Reprovou, devolve.
+2. **Lavar de novo** o cárter e o virabrequim com escova e solvente, soprando cada galeria. Cavaco esquecido destrói o motor.
+3. **Virabrequim e bielas.** Medir a folga de cada bronzina com Plastigage. Parafusos de biela novos, com torquímetro.
+4. **Comando e tuchos.** Alinhar as marcas das engrenagens e fotografar.
+5. **Fechar o cárter.** Vedante próprio em película fina. Apertar na ordem e no torque do manual. O virabrequim deve girar com a mão, liso.
+6. **Folga axial do virabrequim.** Medir com relógio comparador e ajustar com os calços. Ela suporta a tração da hélice.
+7. **Pistões e cilindros.** Conferir a folga dos anéis dentro do cilindro e a seta do pistão.
+8. **Cabeçotes.** Medir o volume das câmaras e a taxa de compressão. Apertar em etapas, em cruz.
+9. **Válvulas.** Regular a frio, no valor dos planos. Girar duas voltas e medir de novo.
+10. **Bomba de óleo, captadores de ar, carburador e ignição**, conforme os planos.
+11. **Antes da primeira partida:** sem velas, girar com o arranque até aparecer pressão de óleo.
+
+Cada torque aplicado vai para a ficha. "Acho que apertei" significa refazer.
 
 ## 5. Cubo e hélice
 
@@ -78,19 +85,29 @@ Prevalecem os limites dos planos, se mais restritivos.
 - Regular a mistura **no campo de 900 m**. Acertada ao nível do mar, fica rica lá em cima e perde potência.
 - Combustível por gravidade.
 
-![](../desenhos/05-combustivel.svg)
+![](../desenhos/combustivel.svg)
 
 - Ignição conforme os planos. Duas chaves de corte.
 
-![](../desenhos/04-eletrico.svg)
+![](../desenhos/eletrica.svg)
 
-## 8. E os motores de moto?
+## 8. Quando algo dá errado
 
-Uma Suzuki GS500 com redução daria 1,2 a 1,4 m/s a 900 m neste avião: no limite, e ainda exigiria projetar redução, berço e CG. Fica como reserva. Motores de até 400 cc não servem para esta altitude. O estudo da redução por corrente está na marca `v1-legal-eagle-xl` do Git.
+| Sintoma | Causa provável |
+|---|---|
+| Não pega | Sem faísca, sem gasolina ou ignição fora do ponto |
+| Pega e morre | Torneira fechada, respiro do tanque entupido, mistura errada |
+| Cilindro de trás quente | Captador mal vedado, mistura pobre, ponto adiantado |
+| Pressão de óleo caindo com o calor | Folga grande nas bronzinas, óleo fino ou quente demais |
+| Vibração | Hélice desbalanceada ou desalinhada, cilindro falhando |
+| Perde rotação aos poucos | **Gelo no carburador**: ligar o ar quente |
+| Rotação baixa e motor saudável | Passo da hélice alto demais |
+
+Pressão de óleo zerada ou batida metálica: **desligue na hora**.
 
 ## 9. Aprovação
 
-O motor só vai para o avião depois das 10 h do documento 05 e com a **tração mínima da tabela**:
+O motor só vai para o avião depois das 10 h do [documento 06](06-ensaios.md) e com a **tração mínima da tabela**:
 
 | Local do ensaio | Tração mínima |
 |---|---|

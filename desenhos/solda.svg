@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520">
+<rect x="0.0" y="0.0" width="1000.0" height="520.0" fill="#fff" stroke="none" stroke-width="2" rx="0"/>
+<text x="20.0" y="30.0" font-size="18" text-anchor="start" fill="#222" font-weight="bold" font-family="DejaVu Sans,Arial,sans-serif">Solda de tubos: encaixe e aparência</text>
+<text x="20.0" y="506.0" font-size="12" text-anchor="start" fill="#a33" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">A aprovação vem do corpo de prova cortado e dobrado, não só da aparência.</text>
+<text x="170.0" y="65.0" font-size="13" text-anchor="middle" fill="#222" font-weight="bold" font-family="DejaVu Sans,Arial,sans-serif">1. ENCAIXE</text>
+<text x="660.0" y="65.0" font-size="13" text-anchor="middle" fill="#222" font-weight="bold" font-family="DejaVu Sans,Arial,sans-serif">2. CORDÃO</text>
+<rect x="60.0" y="190.0" width="230.0" height="40.0" fill="#c7ccd1" stroke="#222" stroke-width="2" rx="0"/>
+<polygon points="150.0,100.0 200.0,100.0 200.0,190.0 200.0,190.0 195.0,190.0 190.0,190.0 185.0,190.0 180.0,190.0 175.0,190.0 170.0,190.0 165.0,190.0 160.0,190.0 155.0,190.0 150.0,190.0 150.0,100.0" fill="#c7ccd1" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<text x="175.0" y="255.0" font-size="13" text-anchor="middle" fill="#2f7d4f" font-weight="bold" font-family="DejaVu Sans,Arial,sans-serif">CERTO: boca de peixe, folga até 0,8 mm</text>
+<rect x="60.0" y="380.0" width="230.0" height="40.0" fill="#c7ccd1" stroke="#222" stroke-width="2" rx="0"/>
+<polygon points="150.0,290.0 200.0,290.0 200.0,362.0 200.0,362.0 195.0,370.0 190.0,362.0 185.0,370.0 180.0,362.0 175.0,370.0 170.0,362.0 165.0,370.0 160.0,362.0 155.0,370.0 150.0,362.0 150.0,290.0" fill="#c7ccd1" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<text x="175.0" y="445.0" font-size="13" text-anchor="middle" fill="#b8402a" font-weight="bold" font-family="DejaVu Sans,Arial,sans-serif">ERRADO: folga grande tapada com solda</text>
+<rect x="400.0" y="85.0" width="520.0" height="56.0" fill="#c7ccd1" stroke="#222" stroke-width="2" rx="0"/>
+<line x1="400.0" y1="113.0" x2="920.0" y2="113.0" stroke="#666" stroke-width="1" stroke-dasharray=""/>
+<ellipse cx="430" cy="113" rx="11" ry="11" fill="#e3e6ea" stroke="#555" stroke-width="1"/>
+<ellipse cx="444" cy="113" rx="11" ry="11" fill="#e3e6ea" stroke="#555" stroke-width="1"/>
+<ellipse cx="458" cy="113" rx="11" ry="11" fill="#e3e6ea" stroke="#555" stroke-width="1"/>
+<ellipse cx="472" cy="113" rx="11" ry="11" fill="#e3e6ea" stroke="#555" stroke-width="1"/>
+<ellipse cx="486" cy="113" rx="11" ry="11" fill="#e3e6ea" stroke="#555" stroke-width="1"/>
+<ellipse cx="500" cy="113" rx="11" ry="11" fill="#e3e6ea" stroke="#555" stroke-width="1"/>
+<ellipse cx="514" cy="113" rx="11" ry="11" fill="#e3e6ea" stroke="#555" stroke-width="1"/>
+<ellipse cx="528" cy="113" rx="11" ry="11" fill="#e3e6ea" stroke="#555" stroke-width="1"/>
+<ellipse cx="542" cy="113" rx="11" ry="11" fill="#e3e6ea" stroke="#555" stroke-width="1"/>
+<ellipse cx="555" cy="113" rx="11" ry="11" fill="#e3e6ea" stroke="#555" stroke-width="1"/>
+<ellipse cx="569" cy="113" rx="11" ry="11" fill="#e3e6ea" stroke="#555" stroke-width="1"/>
+<ellipse cx="583" cy="113" rx="11" ry="11" fill="#e3e6ea" stroke="#555" stroke-width="1"/>
+<ellipse cx="597" cy="113" rx="11" ry="11" fill="#e3e6ea" stroke="#555" stroke-width="1"/>
+<ellipse cx="611" cy="113" rx="11" ry="11" fill="#e3e6ea" stroke="#555" stroke-width="1"/>
+<ellipse cx="625" cy="113" rx="11" ry="11" fill="#e3e6ea" stroke="#555" stroke-width="1"/>
+<ellipse cx="639" cy="113" rx="11" ry="11" fill="#e3e6ea" stroke="#555" stroke-width="1"/>
+<ellipse cx="653" cy="113" rx="11" ry="11" fill="#e3e6ea" stroke="#555" stroke-width="1"/>
+<ellipse cx="667" cy="113" rx="11" ry="11" fill="#e3e6ea" stroke="#555" stroke-width="1"/>
+<ellipse cx="681" cy="113" rx="11" ry="11" fill="#e3e6ea" stroke="#555" stroke-width="1"/>
+<ellipse cx="695" cy="113" rx="11" ry="11" fill="#e3e6ea" stroke="#555" stroke-width="1"/>
+<ellipse cx="709" cy="113" rx="11" ry="11" fill="#e3e6ea" stroke="#555" stroke-width="1"/>
+<ellipse cx="723" cy="113" rx="11" ry="11" fill="#e3e6ea" stroke="#555" stroke-width="1"/>
+<ellipse cx="737" cy="113" rx="11" ry="11" fill="#e3e6ea" stroke="#555" stroke-width="1"/>
+<ellipse cx="751" cy="113" rx="11" ry="11" fill="#e3e6ea" stroke="#555" stroke-width="1"/>
+<ellipse cx="765" cy="113" rx="11" ry="11" fill="#e3e6ea" stroke="#555" stroke-width="1"/>
+<ellipse cx="778" cy="113" rx="11" ry="11" fill="#e3e6ea" stroke="#555" stroke-width="1"/>
+<ellipse cx="792" cy="113" rx="11" ry="11" fill="#e3e6ea" stroke="#555" stroke-width="1"/>
+<ellipse cx="806" cy="113" rx="11" ry="11" fill="#e3e6ea" stroke="#555" stroke-width="1"/>
+<ellipse cx="820" cy="113" rx="11" ry="11" fill="#e3e6ea" stroke="#555" stroke-width="1"/>
+<ellipse cx="834" cy="113" rx="11" ry="11" fill="#e3e6ea" stroke="#555" stroke-width="1"/>
+<ellipse cx="848" cy="113" rx="11" ry="11" fill="#e3e6ea" stroke="#555" stroke-width="1"/>
+<ellipse cx="862" cy="113" rx="11" ry="11" fill="#e3e6ea" stroke="#555" stroke-width="1"/>
+<ellipse cx="876" cy="113" rx="11" ry="11" fill="#e3e6ea" stroke="#555" stroke-width="1"/>
+<ellipse cx="890" cy="113" rx="11" ry="11" fill="#e3e6ea" stroke="#555" stroke-width="1"/>
+<text x="660.0" y="161.0" font-size="13" text-anchor="middle" fill="#2f7d4f" font-weight="bold" font-family="DejaVu Sans,Arial,sans-serif">CERTO: escamas iguais, largura constante, sem mordedura</text>
+<rect x="400.0" y="185.0" width="520.0" height="56.0" fill="#c7ccd1" stroke="#222" stroke-width="2" rx="0"/>
+<line x1="400.0" y1="213.0" x2="920.0" y2="213.0" stroke="#666" stroke-width="1" stroke-dasharray=""/>
+<ellipse cx="430" cy="213" rx="19" ry="6" fill="#9b8f86" stroke="#555" stroke-width="1"/>
+<ellipse cx="454" cy="213" rx="19" ry="13" fill="#9b8f86" stroke="#555" stroke-width="1"/>
+<ellipse cx="478" cy="213" rx="19" ry="7" fill="#9b8f86" stroke="#555" stroke-width="1"/>
+<ellipse cx="503" cy="213" rx="19" ry="14" fill="#9b8f86" stroke="#555" stroke-width="1"/>
+<ellipse cx="527" cy="213" rx="19" ry="8" fill="#9b8f86" stroke="#555" stroke-width="1"/>
+<ellipse cx="551" cy="213" rx="19" ry="15" fill="#9b8f86" stroke="#555" stroke-width="1"/>
+<ellipse cx="575" cy="213" rx="19" ry="9" fill="#9b8f86" stroke="#555" stroke-width="1"/>
+<ellipse cx="599" cy="213" rx="19" ry="16" fill="#9b8f86" stroke="#555" stroke-width="1"/>
+<ellipse cx="624" cy="213" rx="19" ry="10" fill="#9b8f86" stroke="#555" stroke-width="1"/>
+<ellipse cx="648" cy="213" rx="19" ry="17" fill="#9b8f86" stroke="#555" stroke-width="1"/>
+<ellipse cx="672" cy="213" rx="19" ry="11" fill="#9b8f86" stroke="#555" stroke-width="1"/>
+<ellipse cx="696" cy="213" rx="19" ry="18" fill="#9b8f86" stroke="#555" stroke-width="1"/>
+<ellipse cx="721" cy="213" rx="19" ry="12" fill="#9b8f86" stroke="#555" stroke-width="1"/>
+<ellipse cx="745" cy="213" rx="19" ry="6" fill="#9b8f86" stroke="#555" stroke-width="1"/>
+<ellipse cx="769" cy="213" rx="19" ry="13" fill="#9b8f86" stroke="#555" stroke-width="1"/>
+<ellipse cx="793" cy="213" rx="19" ry="7" fill="#9b8f86" stroke="#555" stroke-width="1"/>
+<ellipse cx="817" cy="213" rx="19" ry="14" fill="#9b8f86" stroke="#555" stroke-width="1"/>
+<ellipse cx="842" cy="213" rx="19" ry="8" fill="#9b8f86" stroke="#555" stroke-width="1"/>
+<ellipse cx="866" cy="213" rx="19" ry="15" fill="#9b8f86" stroke="#555" stroke-width="1"/>
+<ellipse cx="890" cy="213" rx="19" ry="9" fill="#9b8f86" stroke="#555" stroke-width="1"/>
+<text x="660.0" y="261.0" font-size="13" text-anchor="middle" fill="#b8402a" font-weight="bold" font-family="DejaVu Sans,Arial,sans-serif">ERRADO: irregular, com furos e respingos</text>
+<rect x="400.0" y="285.0" width="520.0" height="56.0" fill="#c7ccd1" stroke="#222" stroke-width="2" rx="0"/>
+<rect x="420.0" y="309.0" width="480.0" height="8.0" fill="#eee" stroke="#555" stroke-width="1" rx="4"/>
+<text x="660.0" y="361.0" font-size="13" text-anchor="middle" fill="#b8402a" font-weight="bold" font-family="DejaVu Sans,Arial,sans-serif">ERRADO: cordão alto e fino: não penetrou (solda fria)</text>
+<rect x="400.0" y="385.0" width="520.0" height="56.0" fill="#c7ccd1" stroke="#222" stroke-width="2" rx="0"/>
+<rect x="420.0" y="398.0" width="480.0" height="30.0" fill="#8c98a6" stroke="#444" stroke-width="1" rx="10"/>
+<line x1="420.0" y1="396.0" x2="900.0" y2="396.0" stroke="#b8402a" stroke-width="2" stroke-dasharray=""/>
+<line x1="420.0" y1="430.0" x2="900.0" y2="430.0" stroke="#b8402a" stroke-width="2" stroke-dasharray=""/>
+<text x="660.0" y="461.0" font-size="13" text-anchor="middle" fill="#b8402a" font-weight="bold" font-family="DejaVu Sans,Arial,sans-serif">ERRADO: largo e com sulco na borda: calor demais</text>
+</svg>

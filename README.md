@@ -1,33 +1,46 @@
 # Ultraleve para uma pessoa, com motor VW a ar
 
-Documentação para construir um avião ultraleve para piloto de até 100 kg, operando a cerca de 900 m de altitude: célula do **Double Eagle** (planos comprados do fabricante), voada por uma pessoa, com motor **VW a ar de 1835 cc**.
+Manual em português para construir um **Double Eagle** com motor de Fusca ampliado para 1835 cc, para piloto de até 100 kg, operando a cerca de 900 m de altitude. Escrito para quem nunca construiu um avião.
 
-![](desenhos/03-comparacao.svg)
+> ⚠️ **Projeto preliminar, não ensaiado.** Voar em aeronave experimental pode matar. Nada aqui está liberado para voo sem os planos originais, a revisão de um engenheiro habilitado, todos os ensaios e um piloto formado.
 
-> **Projeto preliminar, não ensaiado.** Voar em aeronave experimental pode matar. Nada aqui está liberado para voo sem revisão de engenheiro habilitado, os ensaios do documento 05 e um piloto formado.
+## Baixar em PDF
 
-| Nº | Documento | PDF |
-|---|---|---|
-| 00 | [Guia mestre](docs/00-guia-mestre.md) (comece aqui) | [PDF](pdf/00-guia-mestre.pdf) |
-| 01 | [Memorial de cálculo](docs/01-memorial-de-calculo.md) | [PDF](pdf/01-memorial-de-calculo.pdf) |
-| 02 | [Motor VW 1835](docs/02-motor-vw.md) | [PDF](pdf/02-motor-vw.pdf) |
-| 03 | [Construção da célula](docs/03-construcao-da-celula.md) | [PDF](pdf/03-construcao-da-celula.pdf) |
-| 04 | [Materiais e compra em desmanche](docs/04-materiais-e-compras.md) | [PDF](pdf/04-materiais-e-compras.pdf) |
-| 05 | [Ensaios e qualidade](docs/05-ensaios-e-qualidade.md) | [PDF](pdf/05-ensaios-e-qualidade.pdf) |
-| 06 | [Manual de voo e manutenção](docs/06-manual-de-voo-e-manutencao.md) | [PDF](pdf/06-manual-de-voo-e-manutencao.pdf) |
-| 07 | [Legislação e formação do piloto](docs/07-legislacao-e-formacao.md) | [PDF](pdf/07-legislacao-e-formacao.pdf) |
-| 08 | [Caderno de desenhos](docs/08-caderno-de-desenhos.md) | [PDF](pdf/08-caderno-de-desenhos.pdf) |
+- 📘 **[Manual completo](pdf/manual-ultraleve.pdf)**
+- 📋 **[Fichas de oficina](pdf/fichas-de-oficina.pdf)**, para imprimir e preencher
 
-Tudo em um arquivo: [ultraleve-completo.pdf](pdf/ultraleve-completo.pdf)
+## Ler aqui
 
-Os planos do Double Eagle têm direitos autorais e **não** estão aqui. Compre em [legaleagleairplane.com](https://legaleagleairplane.com/shop/).
+| Documento | Para quê |
+|---|---|
+| [01 Comece aqui](docs/01-comece-aqui.md) | O avião, quem faz o quê, roteiro, custos e pendências |
+| [02 Oficina e técnicas](docs/02-oficina-e-tecnicas.md) | Ferramentas, madeira, cola, solda, parafusos, cabos e peças de treino |
+| [03 Materiais e compras](docs/03-materiais-e-compras.md) | O que comprar, onde, e o que pode vir de desmanche |
+| [04 Motor](docs/04-motor.md) | Usinar, montar e regular o VW 1835 |
+| [05 Construção da célula](docs/05-celula.md) | Cauda, asas, fuselagem, comandos e tela, passo a passo |
+| [06 Ensaios](docs/06-ensaios.md) | Provar que cada parte aguenta, pesar e achar o CG |
+| [07 Voo e manutenção](docs/07-voo-e-manutencao.md) | Limites, velocidades, emergências e revisões |
+| [08 Legislação, piloto e pista](docs/08-legislacao-piloto-e-pista.md) | Cadastro, formação e escolha do terreno |
+| [09 Memorial de cálculo](docs/09-memorial-de-calculo.md) | Para o engenheiro |
+| [10 Glossário](docs/10-glossario.md) | Os termos, em linguagem simples |
 
-## Refazer os cálculos e os PDFs
+Os planos do avião têm direitos autorais e **não estão aqui**: compre em [legaleagleairplane.com](https://legaleagleairplane.com/shop/).
+
+## Pastas
+
+| Pasta | Conteúdo |
+|---|---|
+| `docs/` | Textos. **É aqui que se edita** |
+| `pdf/` | Gerado a partir de `docs/`. Não editar |
+| `desenhos/` | Gerado por `ferramentas/gerar_desenhos.py`. Não editar |
+| `calculo/` | Programa de cálculo e seu resultado |
+| `ferramentas/` | Geradores de desenhos e PDFs |
+
+Para atualizar tudo, em Linux, com Python 3 e Google Chrome:
 
 ```
+pip install markdown
 python3 calculo/dimensionamento.py > calculo/resultado.txt
 python3 ferramentas/gerar_desenhos.py
-pip install markdown && python3 ferramentas/gerar_pdfs.py   # precisa do Google Chrome e do pdfunite
+python3 ferramentas/gerar_pdfs.py
 ```
-
-Versão anterior (Legal Eagle XL com Falcon 400): marca `v1-legal-eagle-xl`.

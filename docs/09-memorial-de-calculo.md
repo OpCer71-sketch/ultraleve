@@ -1,6 +1,6 @@
 # Memorial de cálculo
 
-Todos os números saem de `calculo/dimensionamento.py`. A saída completa está no Anexo A. Verificação preliminar: não substitui a revisão de um engenheiro habilitado.
+Todos os números saem de `calculo/dimensionamento.py`. A saída completa está em `calculo/resultado.txt`. Documento técnico, para o engenheiro: o construtor não precisa dele para trabalhar. Verificação preliminar: não substitui a revisão de um engenheiro habilitado.
 
 ## 1. Método e validade
 
@@ -21,6 +21,10 @@ Piloto de 100 kg. Double Eagle com 20 L, Legal Eagle XL com 10 L. Mínimo do pro
 | **Double Eagle + VW 1835, conservador** | 309 / 408 kg | **1,7** | **1,5** | 563 m | **Escolhido** |
 | Double Eagle + VW 1835, otimista | 309 / 408 kg | 2,9 | 2,6 | 360 m | Referência |
 | Double Eagle + GS500 com redução | 309 / 408 kg | 1,4 | 1,2 | 648 m | No limite; reserva |
+
+![](../desenhos/comparacao-de-motores.svg)
+
+Motor Subaru 2.5: descartado. Instalado, com radiador e redução, pesaria por estimativa 150 kg ou mais, e o avião passaria de 200 kg vazio.
 
 O Cabin Eagle, do mesmo fabricante, pesa 221 kg vazio e passa do limite legal de 200 kg.
 
@@ -63,7 +67,7 @@ Terra fofa ou grama, sem vento. **Acima de 25 °C, a 900 m, não passar de 309 k
 
 Limite de +4 g e -2 g; último de +6 g e -3 g. Os 4 g do fabricante, a 408 kg, equivalem a 5,3 g de sustentação a 309 kg. **Não use essa folga para manobrar:** o motor, o banco e as ferragens continuam limitados a 4 g. A rajada de 7,5 m/s a 129 km/h dá +2,5 g.
 
-![](../desenhos/06-envelope-vn.svg)
+![](../desenhos/envelope-de-voo.svg)
 
 ## 6. Cargas na asa e nos montantes, a 330 kg
 
@@ -93,12 +97,8 @@ Use o tubo de montante e o **contramontante** dos planos. Sem o contramontante, 
 
 ## 8. Centro de gravidade
 
-O motor é o previsto nos planos, na posição prevista. **Siga a faixa de CG dos planos** e confira pela pesagem do documento 05. Não calculei os braços porque o fabricante não os publica.
+O motor é o previsto nos planos, na posição prevista. **Siga a faixa de CG dos planos** e confira pela pesagem do [documento 06](06-ensaios.md). Não calculei os braços porque o fabricante não os publica.
 
 ## 9. O que este memorial não cobre
 
 Fuselagem, ferragens e berço (cobertos pelos planos), fadiga, vibração do conjunto motor e hélice, vibração aeroelástica e qualidades de voo.
-
-## Anexo A. Saída completa do programa
-
-<!--RESULTADO-->

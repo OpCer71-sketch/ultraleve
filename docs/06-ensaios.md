@@ -1,6 +1,8 @@
-# Ensaios e controle de qualidade
+# Ensaios
 
-Reprovou, pare. Não existe "quase passou". Fotografe tudo, assine e date. Cada ensaio crítico precisa de **duas pessoas**, uma delas que não tenha feito a peça.
+Reprovou, pare. Não existe "quase passou". Fotografe, date e assine nas [fichas de oficina](fichas-de-oficina.md). Todo ensaio tem uma segunda pessoa, que não fez a peça.
+
+**Meça antes, durante e depois.** O que importa é se a peça volta ao lugar.
 
 ## 1. Corpos de prova de solda
 
@@ -37,7 +39,9 @@ Superfícies travadas no batente. Aplicar no comando e manter 1 min:
 
 ## 5. Motor em bancada: 10 horas
 
-![](../desenhos/08-bancada.svg)
+**Preparação:** carrinho ou suporte pesado e ancorado, protetor atrás do operador, extintor, área isolada com fita. Uma pessoa opera, outra só vigia e corta a ignição.
+
+![](../desenhos/ensaio-de-tracao.svg)
 
 Com a hélice, o berço e os coxins definitivos.
 
@@ -53,13 +57,13 @@ Com a hélice, o berço e os coxins definitivos.
 
 **Aprovado:** sem falha, cabeçotes até 200 °C (230 °C por 5 min), óleo até 110 °C, pressão estável, sem trinca nem vazamento. No fim: compressão igual nos quatro cilindros, berço e cubo inspecionados com líquido penetrante, óleo sem limalha.
 
-**Tração estática:** mínimo de 98 kgf a 900 m e 20 °C, ou 112 kgf ao nível do mar a 15 °C. Outros casos no documento 02. Medir 3 vezes. **Reprovou: não comece o avião.**
+**Tração estática:** mínimo de 98 kgf a 900 m e 20 °C, ou 112 kgf ao nível do mar a 15 °C. Outros casos no [documento 04](04-motor.md). Medir 3 vezes. **Reprovou: não comece o avião.**
 
 **Vazão de combustível:** com o avião em atitude de subida e pouco combustível, colher na entrada do carburador. Mínimo de 33 L/h, 1,5 vez o consumo máximo.
 
 ## 6. Ensaio estático da asa
 
-![](../desenhos/07-ensaio-da-asa.svg)
+![](../desenhos/ensaio-da-asa.svg)
 
 Antes da tela, com a asa, os montantes e os parafusos reais.
 
@@ -90,42 +94,23 @@ Avião nivelado em atitude de voo, sem combustível, uma balança em cada roda. 
 
 CG = (soma de peso x distância) ÷ peso total. Percentual = CG ÷ 1,397 m x 100
 
-| Item | Peso (kg) | Distância (m) | Momento |
+![](../desenhos/pesagem.svg)
+
+Exemplo, com os números inventados do desenho:
+
+| Item | Peso (kg) | x Distância (m) | = Momento |
 |---|---|---|---|
-| Roda esquerda | | | |
-| Roda direita | | | |
-| Bequilha | | | |
-| **Vazio** | | | |
-| Piloto | | | |
-| Combustível | | | |
-| **Total** | | | |
+| Duas rodas da frente | 183,0 | 0,08 | 14,6 |
+| Bequilha | 6,0 | 4,20 | 25,2 |
+| **Vazio** | **189,0** | | **39,8** |
+| Piloto e equipamento | 105,0 | 0,70 | 73,5 |
+| Combustível, 20 L | 15,0 | 0,50 | 7,5 |
+| **Total** | **309,0** | | **120,8** |
 
-Calcular para piloto mais leve e mais pesado, com tanque cheio e vazio. Todos dentro da faixa dos planos.
+CG = 120,8 ÷ 309 = 0,391 m. Percentual = 0,391 ÷ 1,397 x 100 = **28%**. Compare com a faixa dos planos.
 
-## 9. Ficha de inspeção (copie uma para cada peça)
+Refaça a conta para o piloto mais leve e o mais pesado, com tanque cheio e vazio. **CG fora da faixa é proibido voar:** atrás demais, o avião fica incontrolável. Corrija mudando a bateria de lugar ou com lastro fixo e aprovado, nunca com peso solto.
 
-| Campo | |
-|---|---|
-| Peça e número | |
-| Material, lote, nota fiscal | |
-| Data e quem fez | |
-| Medidas conferidas | |
-| Resultado do ensaio | |
-| Fotos (arquivo) | |
-| Inspetor 1 | |
-| Inspetor 2 | |
-| Aprovado / reprovado | |
+## 9. Liberação para o primeiro voo
 
-## 10. Liberação para o primeiro voo
-
-- [ ] Relatório do engenheiro assinado
-- [ ] Solda, madeira, cola e compensado aprovados
-- [ ] Asa ensaiada a +4 g e -2 g
-- [ ] Comandos ensaiados, sentido conferido por duas pessoas
-- [ ] Motor com 10 h de bancada e tração mínima atingida
-- [ ] Vazão de combustível de 33 L/h ou mais
-- [ ] Trem ensaiado
-- [ ] Vazio até 200 kg, decolagem até 330 kg e CG na faixa
-- [ ] Todos os parafusos lacrados e contrapinos conferidos
-- [ ] Cadastro do avião e do piloto emitidos
-- [ ] Piloto experiente, equipe de solo, extintor, ambulância ou hospital definidos
+Preencha a lista de liberação das [fichas de oficina](fichas-de-oficina.md). Um item em branco impede o voo.

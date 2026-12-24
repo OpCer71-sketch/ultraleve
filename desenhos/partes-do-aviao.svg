@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560">
+<rect x="0.0" y="0.0" width="1000.0" height="560.0" fill="#fff" stroke="none" stroke-width="2" rx="0"/>
+<text x="20.0" y="30.0" font-size="18" text-anchor="start" fill="#222" font-weight="bold" font-family="DejaVu Sans,Arial,sans-serif">Nomes das partes</text>
+<text x="20.0" y="546.0" font-size="12" text-anchor="start" fill="#a33" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">Desenho didático, fora de escala.</text>
+<polygon points="330.0,150.0 345.0,132.0 400.0,125.0 520.0,140.0 590.0,152.0 330.0,156.0" fill="#dbe8f5" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="230.0,215.0 340.0,160.0 560.0,165.0 880.0,235.0" fill="none" stroke="#222" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="230.0,290.0 370.0,330.0 560.0,320.0 880.0,262.0" fill="none" stroke="#222" stroke-width="4" stroke-linejoin="round"/>
+<line x1="230.0" y1="215.0" x2="230.0" y2="290.0" stroke="#222" stroke-width="2" stroke-dasharray=""/>
+<line x1="340.0" y1="160.0" x2="370.0" y2="330.0" stroke="#222" stroke-width="2" stroke-dasharray=""/>
+<line x1="560.0" y1="165.0" x2="560.0" y2="320.0" stroke="#222" stroke-width="2" stroke-dasharray=""/>
+<line x1="660.0" y1="187.0" x2="660.0" y2="302.0" stroke="#222" stroke-width="2" stroke-dasharray=""/>
+<line x1="770.0" y1="211.0" x2="770.0" y2="282.0" stroke="#222" stroke-width="2" stroke-dasharray=""/>
+<line x1="880.0" y1="235.0" x2="880.0" y2="262.0" stroke="#222" stroke-width="2" stroke-dasharray=""/>
+<line x1="230.0" y1="290.0" x2="340.0" y2="160.0" stroke="#222" stroke-width="2" stroke-dasharray=""/>
+<line x1="560.0" y1="320.0" x2="660.0" y2="187.0" stroke="#222" stroke-width="2" stroke-dasharray=""/>
+<line x1="660.0" y1="302.0" x2="770.0" y2="211.0" stroke="#222" stroke-width="2" stroke-dasharray=""/>
+<polygon points="790.0,215.0 840.0,120.0 905.0,120.0 905.0,262.0 880.0,262.0" fill="#dbe8f5" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<line x1="860.0" y1="120.0" x2="860.0" y2="240.0" stroke="#222" stroke-width="2" stroke-dasharray=""/>
+<rect x="770.0" y="225.0" width="135.0" height="9.0" fill="#9fc0e0" stroke="#222" stroke-width="2" rx="0"/>
+<line x1="850.0" y1="225.0" x2="850.0" y2="234.0" stroke="#222" stroke-width="2" stroke-dasharray=""/>
+<rect x="130.0" y="212.0" width="90.0" height="55.0" fill="#ddd" stroke="#222" stroke-width="2" rx="0"/>
+<text x="175.0" y="245.0" font-size="13" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">motor</text>
+<rect x="112.0" y="225.0" width="18.0" height="24.0" fill="#999" stroke="#222" stroke-width="2" rx="0"/>
+<polygon points="100.0,120.0 110.0,237.0 100.0,354.0 92.0,237.0" fill="#b98a4a" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<line x1="400.0" y1="155.0" x2="368.0" y2="328.0" stroke="#666" stroke-width="5" stroke-dasharray=""/>
+<circle cx="360.0" cy="390.0" r="38.0" fill="#eee" stroke="#222" stroke-width="2"/>
+<line x1="355.0" y1="328.0" x2="360.0" y2="390.0" stroke="#222" stroke-width="5" stroke-dasharray=""/>
+<circle cx="895.0" cy="300.0" r="12.0" fill="#eee" stroke="#222" stroke-width="2"/>
+<line x1="880.0" y1="262.0" x2="895.0" y2="300.0" stroke="#222" stroke-width="2" stroke-dasharray=""/>
+<circle cx="480.0" cy="215.0" r="20.0" fill="#f5e3cf" stroke="#222" stroke-width="2"/>
+<polyline points="480.0,236.0 490.0,295.0 420.0,288.0 375.0,318.0" fill="none" stroke="#a86" stroke-width="7" stroke-linejoin="round"/>
+<line x1="415.0" y1="250.0" x2="405.0" y2="318.0" stroke="#222" stroke-width="4" stroke-dasharray=""/>
+<rect x="215.0" y="205.0" width="8.0" height="95.0" fill="#777" stroke="#222" stroke-width="2" rx="0"/>
+<line x1="60.0" y1="90.0" x2="98.0" y2="150.0" stroke="#888" stroke-width="1" stroke-dasharray=""/>
+<circle cx="98.0" cy="150.0" r="3.0" fill="#222" stroke="#222" stroke-width="2"/>
+<text x="60.0" y="84.0" font-size="13" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">hélice</text>
+<line x1="230.0" y1="95.0" x2="219.0" y2="206.0" stroke="#888" stroke-width="1" stroke-dasharray=""/>
+<circle cx="219.0" cy="206.0" r="3.0" fill="#222" stroke="#222" stroke-width="2"/>
+<text x="230.0" y="89.0" font-size="13" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">parede de fogo</text>
+<line x1="430.0" y1="85.0" x2="450.0" y2="128.0" stroke="#888" stroke-width="1" stroke-dasharray=""/>
+<circle cx="450.0" cy="128.0" r="3.0" fill="#222" stroke="#222" stroke-width="2"/>
+<text x="430.0" y="79.0" font-size="13" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">asa</text>
+<line x1="560.0" y1="70.0" x2="500.0" y2="138.0" stroke="#888" stroke-width="1" stroke-dasharray=""/>
+<circle cx="500.0" cy="138.0" r="3.0" fill="#222" stroke="#222" stroke-width="2"/>
+<text x="565.0" y="74.0" font-size="13" text-anchor="start" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">longarinas (dentro da asa)</text>
+<line x1="640.0" y1="115.0" x2="680.0" y2="192.0" stroke="#888" stroke-width="1" stroke-dasharray=""/>
+<circle cx="680.0" cy="192.0" r="3.0" fill="#222" stroke="#222" stroke-width="2"/>
+<text x="640.0" y="109.0" font-size="13" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">longarão (tubo)</text>
+<line x1="840.0" y1="80.0" x2="845.0" y2="120.0" stroke="#888" stroke-width="1" stroke-dasharray=""/>
+<circle cx="845.0" cy="120.0" r="3.0" fill="#222" stroke="#222" stroke-width="2"/>
+<text x="840.0" y="74.0" font-size="13" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">deriva (parte fixa)</text>
+<line x1="935.0" y1="175.0" x2="890.0" y2="175.0" stroke="#888" stroke-width="1" stroke-dasharray=""/>
+<circle cx="890.0" cy="175.0" r="3.0" fill="#222" stroke="#222" stroke-width="2"/>
+<text x="940.0" y="179.0" font-size="13" text-anchor="start" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">leme</text>
+<line x1="700.0" y1="400.0" x2="800.0" y2="232.0" stroke="#888" stroke-width="1" stroke-dasharray=""/>
+<circle cx="800.0" cy="232.0" r="3.0" fill="#222" stroke="#222" stroke-width="2"/>
+<text x="695.0" y="404.0" font-size="13" text-anchor="end" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">estabilizador horizontal</text>
+<line x1="720.0" y1="440.0" x2="880.0" y2="232.0" stroke="#888" stroke-width="1" stroke-dasharray=""/>
+<circle cx="880.0" cy="232.0" r="3.0" fill="#222" stroke="#222" stroke-width="2"/>
+<text x="715.0" y="444.0" font-size="13" text-anchor="end" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">profundor (parte móvel)</text>
+<line x1="910.0" y1="350.0" x2="897.0" y2="312.0" stroke="#888" stroke-width="1" stroke-dasharray=""/>
+<circle cx="897.0" cy="312.0" r="3.0" fill="#222" stroke="#222" stroke-width="2"/>
+<text x="910.0" y="344.0" font-size="13" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">bequilha</text>
+<line x1="250.0" y1="400.0" x2="322.0" y2="390.0" stroke="#888" stroke-width="1" stroke-dasharray=""/>
+<circle cx="322.0" cy="390.0" r="3.0" fill="#222" stroke="#222" stroke-width="2"/>
+<text x="245.0" y="404.0" font-size="13" text-anchor="end" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">roda do trem principal</text>
+<line x1="250.0" y1="440.0" x2="384.0" y2="240.0" stroke="#888" stroke-width="1" stroke-dasharray=""/>
+<circle cx="384.0" cy="240.0" r="3.0" fill="#222" stroke="#222" stroke-width="2"/>
+<text x="245.0" y="444.0" font-size="13" text-anchor="end" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">montante (sustenta a asa)</text>
+<line x1="470.0" y1="400.0" x2="408.0" y2="290.0" stroke="#888" stroke-width="1" stroke-dasharray=""/>
+<circle cx="408.0" cy="290.0" r="3.0" fill="#222" stroke="#222" stroke-width="2"/>
+<text x="475.0" y="404.0" font-size="13" text-anchor="start" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">manche</text>
+<line x1="150.0" y1="330.0" x2="180.0" y2="268.0" stroke="#888" stroke-width="1" stroke-dasharray=""/>
+<circle cx="180.0" cy="268.0" r="3.0" fill="#222" stroke="#222" stroke-width="2"/>
+<text x="150.0" y="324.0" font-size="13" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">berço prende o motor aqui atrás</text>
+</svg>

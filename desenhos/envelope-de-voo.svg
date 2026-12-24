@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560">
 <rect x="0.0" y="0.0" width="1000.0" height="560.0" fill="#fff" stroke="none" stroke-width="2" rx="0"/>
-<text x="20.0" y="30.0" font-size="18" text-anchor="start" fill="#222" font-weight="bold" font-family="DejaVu Sans,Arial,sans-serif">6. Envelope de voo (V-n) a 330 kg</text>
+<text x="20.0" y="30.0" font-size="18" text-anchor="start" fill="#222" font-weight="bold" font-family="DejaVu Sans,Arial,sans-serif">Envelope de voo (V-n) a 330 kg</text>
 <text x="20.0" y="546.0" font-size="12" text-anchor="start" fill="#a33" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">Calculado com CLmax 1,45 e -0,9. A VNE de 129 km/h é provisória: vale a dos planos, se menor.</text>
 <line x1="90.0" y1="476.0" x2="900.0" y2="476.0" stroke="#ddd" stroke-width="1" stroke-dasharray=""/>
 <text x="78.0" y="480.0" font-size="12" text-anchor="end" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">-3</text>

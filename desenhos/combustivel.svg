@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480">
 <rect x="0.0" y="0.0" width="1000.0" height="480.0" fill="#fff" stroke="none" stroke-width="2" rx="0"/>
-<text x="20.0" y="30.0" font-size="18" text-anchor="start" fill="#222" font-weight="bold" font-family="DejaVu Sans,Arial,sans-serif">5. Sistema de combustível por gravidade</text>
+<text x="20.0" y="30.0" font-size="18" text-anchor="start" fill="#222" font-weight="bold" font-family="DejaVu Sans,Arial,sans-serif">Sistema de combustível por gravidade</text>
 <text x="20.0" y="466.0" font-size="12" text-anchor="start" fill="#a33" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">Fundo do tanque no mínimo 25 cm acima da cuba do carburador com o nariz 15° para cima. Vazão mínima no ensaio: 33 L/h.</text>
 <rect x="60.0" y="80.0" width="240.0" height="110.0" fill="#eef3f9" stroke="#222" stroke-width="2" rx="6"/>
 <text x="180.0" y="124.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">TANQUE</text>

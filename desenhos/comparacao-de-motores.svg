@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470">
 <rect x="0.0" y="0.0" width="1000.0" height="470.0" fill="#fff" stroke="none" stroke-width="2" rx="0"/>
-<text x="20.0" y="30.0" font-size="18" text-anchor="start" fill="#222" font-weight="bold" font-family="DejaVu Sans,Arial,sans-serif">3. Subida a 900 m de altitude, 30 °C, piloto de 100 kg</text>
+<text x="20.0" y="30.0" font-size="18" text-anchor="start" fill="#222" font-weight="bold" font-family="DejaVu Sans,Arial,sans-serif">Subida a 900 m de altitude, 30 °C, piloto de 100 kg</text>
 <text x="20.0" y="456.0" font-size="12" text-anchor="start" fill="#a33" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">Calculado. Barras do VW 1835: hipótese conservadora e otimista. O ensaio de tração decide qual vale.</text>
 <line x1="400.0" y1="60.0" x2="400.0" y2="400.0" stroke="#ddd" stroke-width="1" stroke-dasharray=""/>
 <text x="400.0" y="420.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">0 m/s</text>

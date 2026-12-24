@@ -1,4 +1,4 @@
-# Legislação e formação do piloto
+# Legislação, piloto e pista
 
 ## 1. Enquadramento
 
@@ -40,7 +40,7 @@ Guarde notas fiscais, em especial a do motor, com a rastreabilidade do desmanche
 
 ## 4. Responsável técnico
 
-Contrate engenheiro aeronáutico, ou mecânico com experiência em aeronaves, registrado no CREA, com ART. Escopo: revisar o documento 01, aprovar substituições de material, desenhar o berço e acompanhar os ensaios. Cursos de engenharia aeronáutica e aeroclubes são bons lugares para achar um.
+Contrate engenheiro aeronáutico, ou mecânico com experiência em aeronaves, registrado no CREA, com ART. Escopo: revisar o [memorial de cálculo](09-memorial-de-calculo.md), aprovar substituições de material, conferir o berço e acompanhar os ensaios. Cursos de engenharia aeronáutica e aeroclubes são bons lugares para achar um.
 
 ## 5. Formação do piloto
 
@@ -62,7 +62,28 @@ Escolha escola com aeronave de asa fixa. Paramotor e trike têm comandos diferen
 
 ## 6. A pista
 
-- 600 m x 20 m a 900 m de altitude, terra compactada, sem buracos, pedras ou cupinzeiros.
-- Cabeceiras livres: sem fios, árvores ou casas nos 300 m seguintes, com área de pouso de emergência.
-- Alinhada ao vento predominante. Biruta visível.
-- Animais e pessoas afastados. Extintor e acesso para ambulância.
+Resolva a pista **antes** de comprar material para o avião.
+
+![](../desenhos/pista-e-obstaculos.svg)
+
+**Medidas mínimas para cerca de 900 m de altitude**
+
+- 600 m x 20 m, terra compactada, sem buraco, pedra, cupinzeiro ou lama.
+- Inclinação de até 2%.
+- Pelo menos um lado de saída livre, abaixo da linha vermelha do desenho. Conte fios e árvores.
+- Área plana de emergência em frente, nos primeiros 300 m depois da pista.
+- Vale com 500 m livres de largura, para poder voltar.
+- Biruta visível, cerca contra animais, acesso para ambulância.
+
+**Como avaliar um terreno**
+
+1. No Google Earth, meça o comprimento e a altitude das duas pontas.
+2. Trace o perfil do relevo por 3 km em cada sentido. Compare com o desenho.
+3. Marque fios de energia. Eles não aparecem no mapa: vá até lá.
+4. Visite cedo e à tarde, em dias diferentes, com uma biruta. Anote o vento.
+5. Leve um instrutor ou piloto da região. A opinião dele vale mais que o cálculo.
+6. Consulte o espaço aéreo e obtenha autorização por escrito do dono.
+
+**Descarte o local** se houver morro acima da linha vermelha nos dois sentidos, fio cruzando a saída ou nenhum lugar para pousar em frente. Se só um lado for livre, pousar e decolar em sentidos opostos só é possível com vento quase nulo.
+
+Alternativa para os primeiros voos: o aeroporto de São Lourenço consta com pista asfaltada de 1.300 m, a 875 m de altitude. Pergunte se aceitam ultraleve.

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470">
 <rect x="0.0" y="0.0" width="1000.0" height="470.0" fill="#fff" stroke="none" stroke-width="2" rx="0"/>
-<text x="20.0" y="30.0" font-size="18" text-anchor="start" fill="#222" font-weight="bold" font-family="DejaVu Sans,Arial,sans-serif">8. Ensaio do motor e da tração estática</text>
+<text x="20.0" y="30.0" font-size="18" text-anchor="start" fill="#222" font-weight="bold" font-family="DejaVu Sans,Arial,sans-serif">Ensaio do motor e da tração estática</text>
 <text x="20.0" y="456.0" font-size="12" text-anchor="start" fill="#a33" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">Área isolada: ninguém no plano da hélice nem a menos de 15 m dela. Corte de ignição na mão do operador.</text>
 <line x1="40.0" y1="390.0" x2="960.0" y2="390.0" stroke="#8a6d3b" stroke-width="3" stroke-dasharray=""/>
 <rect x="330.0" y="310.0" width="260.0" height="24.0" fill="#aaa" stroke="#222" stroke-width="2" rx="0"/>

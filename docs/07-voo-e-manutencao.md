@@ -1,4 +1,4 @@
-# Manual de voo e manutenção
+# Voo e manutenção
 
 Versão preliminar, com valores calculados. Depois dos ensaios em voo, substitua pelos medidos.
 
@@ -36,22 +36,7 @@ A 900 m de altitude, a velocidade em relação ao solo é cerca de 6% maior que 
 
 ## 3. Antes do voo
 
-**Documentos e tempo**
-- [ ] Cadastros do piloto e do avião; espaço de voo autorizado
-- [ ] Vento, chuva, visibilidade. Dúvida significa não voar
-
-**Asas e cauda**
-- [ ] Montantes, contramontantes, pinos e contrapinos
-- [ ] Tela sem rasgo; superfícies livres e sem folga
-- [ ] Cabos, esticadores frenados, sentido correto
-
-**Motor (ignição desligada)**
-- [ ] Hélice sem trinca, parafusos lacrados
-- [ ] Cubo, coxins, berço, captadores de ar, escape, óleo
-- [ ] Combustível visto no tanque; dreno sem água; torneira aberta
-
-**Piloto**
-- [ ] Cinto de 4 pontos, capacete, celular, nada solto
+Use a **lista de verificação** das [fichas de oficina](fichas-de-oficina.md), impressa e plastificada no avião. Faça lendo, não de memória. Se for interrompido, recomece.
 
 ## 4. Procedimentos normais
 
@@ -122,7 +107,7 @@ Evite "pulinhos" na pista. Eles colocam o avião perto do estol, sem altura nem 
 
 | Quando | O que fazer |
 |---|---|
-| Cada voo | Lista da seção 3 |
+| Cada voo | Lista de verificação |
 | 5 h | Torque da hélice e do cubo; berço, coxins e escape; troca do óleo nas primeiras 5 h |
 | 10 h | Soldas perto do motor; cabos e roldanas; vela |
 | 25 h | Óleo e tela; folga das válvulas; carburador; filtro de ar (a cada 5 h em poeira) |
@@ -133,11 +118,4 @@ Evite "pulinhos" na pista. Eles colocam o avião perto do estol, sem altura nem 
 
 Intervalos são iniciais e conservadores. Só aumente com histórico registrado.
 
-## 8. Diário de bordo
-
-| Data | Horas | Total | Pousos | Combustível | Ocorrências e serviços | Assinatura |
-|---|---|---|---|---|---|---|
-| | | | | | | |
-| | | | | | | |
-| | | | | | | |
-| | | | | | | |
+Registre tudo no diário de bordo das [fichas de oficina](fichas-de-oficina.md).

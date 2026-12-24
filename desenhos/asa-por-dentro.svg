@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520">
+<rect x="0.0" y="0.0" width="1000.0" height="520.0" fill="#fff" stroke="none" stroke-width="2" rx="0"/>
+<text x="20.0" y="30.0" font-size="18" text-anchor="start" fill="#222" font-weight="bold" font-family="DejaVu Sans,Arial,sans-serif">Asa por dentro (um painel, visto de cima)</text>
+<text x="20.0" y="506.0" font-size="12" text-anchor="start" fill="#a33" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">Quantidade de nervuras e posições reais: as dos planos.</text>
+<rect x="80.0" y="120.0" width="840.0" height="250.0" fill="#eef4fa" stroke="#222" stroke-width="2" rx="0"/>
+<polygon points="80.0,120.0 920.0,120.0 920.0,135.0 80.0,135.0" fill="#c9dbee" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<rect x="80.0" y="165.0" width="840.0" height="14.0" fill="#c9a26b" stroke="#222" stroke-width="2" rx="0"/>
+<rect x="80.0" y="290.0" width="840.0" height="12.0" fill="#c9a26b" stroke="#222" stroke-width="2" rx="0"/>
+<rect x="80.0" y="120.0" width="6.0" height="250.0" fill="#a57c45" stroke="#7a5a2c" stroke-width="1" rx="0"/>
+<rect x="155.0" y="120.0" width="6.0" height="250.0" fill="#a57c45" stroke="#7a5a2c" stroke-width="1" rx="0"/>
+<rect x="230.0" y="120.0" width="6.0" height="250.0" fill="#a57c45" stroke="#7a5a2c" stroke-width="1" rx="0"/>
+<rect x="305.0" y="120.0" width="6.0" height="250.0" fill="#a57c45" stroke="#7a5a2c" stroke-width="1" rx="0"/>
+<rect x="380.0" y="120.0" width="6.0" height="250.0" fill="#a57c45" stroke="#7a5a2c" stroke-width="1" rx="0"/>
+<rect x="455.0" y="120.0" width="6.0" height="250.0" fill="#a57c45" stroke="#7a5a2c" stroke-width="1" rx="0"/>
+<rect x="530.0" y="120.0" width="6.0" height="250.0" fill="#a57c45" stroke="#7a5a2c" stroke-width="1" rx="0"/>
+<rect x="605.0" y="120.0" width="6.0" height="250.0" fill="#a57c45" stroke="#7a5a2c" stroke-width="1" rx="0"/>
+<rect x="680.0" y="120.0" width="6.0" height="250.0" fill="#a57c45" stroke="#7a5a2c" stroke-width="1" rx="0"/>
+<rect x="755.0" y="120.0" width="6.0" height="250.0" fill="#a57c45" stroke="#7a5a2c" stroke-width="1" rx="0"/>
+<rect x="830.0" y="120.0" width="6.0" height="250.0" fill="#a57c45" stroke="#7a5a2c" stroke-width="1" rx="0"/>
+<rect x="905.0" y="120.0" width="6.0" height="250.0" fill="#a57c45" stroke="#7a5a2c" stroke-width="1" rx="0"/>
+<line x1="86.0" y1="290.0" x2="230.0" y2="179.0" stroke="#b8402a" stroke-width="2" stroke-dasharray=""/>
+<line x1="86.0" y1="179.0" x2="230.0" y2="290.0" stroke="#b8402a" stroke-width="2" stroke-dasharray=""/>
+<line x1="236.0" y1="290.0" x2="380.0" y2="179.0" stroke="#b8402a" stroke-width="2" stroke-dasharray=""/>
+<line x1="236.0" y1="179.0" x2="380.0" y2="290.0" stroke="#b8402a" stroke-width="2" stroke-dasharray=""/>
+<line x1="386.0" y1="290.0" x2="530.0" y2="179.0" stroke="#b8402a" stroke-width="2" stroke-dasharray=""/>
+<line x1="386.0" y1="179.0" x2="530.0" y2="290.0" stroke="#b8402a" stroke-width="2" stroke-dasharray=""/>
+<line x1="536.0" y1="290.0" x2="680.0" y2="179.0" stroke="#b8402a" stroke-width="2" stroke-dasharray=""/>
+<line x1="536.0" y1="179.0" x2="680.0" y2="290.0" stroke="#b8402a" stroke-width="2" stroke-dasharray=""/>
+<line x1="686.0" y1="290.0" x2="830.0" y2="179.0" stroke="#b8402a" stroke-width="2" stroke-dasharray=""/>
+<line x1="686.0" y1="179.0" x2="830.0" y2="290.0" stroke="#b8402a" stroke-width="2" stroke-dasharray=""/>
+<line x1="836.0" y1="290.0" x2="905.0" y2="179.0" stroke="#b8402a" stroke-width="2" stroke-dasharray=""/>
+<line x1="836.0" y1="179.0" x2="905.0" y2="290.0" stroke="#b8402a" stroke-width="2" stroke-dasharray=""/>
+<rect x="600.0" y="310.0" width="315.0" height="58.0" fill="#9fc0e0" stroke="#222" stroke-width="2" rx="0"/>
+<circle cx="545.0" cy="172.0" r="8.0" fill="#d22" stroke="#222" stroke-width="2"/>
+<circle cx="545.0" cy="296.0" r="8.0" fill="#d22" stroke="#222" stroke-width="2"/>
+<circle cx="80.0" cy="172.0" r="8.0" fill="#d22" stroke="#222" stroke-width="2"/>
+<circle cx="80.0" cy="296.0" r="8.0" fill="#d22" stroke="#222" stroke-width="2"/>
+<line x1="170.0" y1="75.0" x2="170.0" y2="125.0" stroke="#888" stroke-width="1" stroke-dasharray=""/>
+<circle cx="170.0" cy="125.0" r="3.0" fill="#222" stroke="#222" stroke-width="2"/>
+<text x="170.0" y="69.0" font-size="13" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">bordo de ataque (frente)</text>
+<line x1="420.0" y1="75.0" x2="420.0" y2="170.0" stroke="#888" stroke-width="1" stroke-dasharray=""/>
+<circle cx="420.0" cy="170.0" r="3.0" fill="#222" stroke="#222" stroke-width="2"/>
+<text x="420.0" y="69.0" font-size="13" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">longarina dianteira: a peça mais importante</text>
+<line x1="700.0" y1="75.0" x2="694.0" y2="150.0" stroke="#888" stroke-width="1" stroke-dasharray=""/>
+<circle cx="694.0" cy="150.0" r="3.0" fill="#222" stroke="#222" stroke-width="2"/>
+<text x="700.0" y="69.0" font-size="13" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">nervuras: dão a forma</text>
+<line x1="150.0" y1="430.0" x2="150.0" y2="298.0" stroke="#888" stroke-width="1" stroke-dasharray=""/>
+<circle cx="150.0" cy="298.0" r="3.0" fill="#222" stroke="#222" stroke-width="2"/>
+<text x="150.0" y="446.0" font-size="13" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">longarina traseira</text>
+<line x1="420.0" y1="430.0" x2="400.0" y2="245.0" stroke="#888" stroke-width="1" stroke-dasharray=""/>
+<circle cx="400.0" cy="245.0" r="3.0" fill="#222" stroke="#222" stroke-width="2"/>
+<text x="420.0" y="446.0" font-size="13" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">diagonais: impedem a asa de dobrar para trás</text>
+<line x1="760.0" y1="430.0" x2="760.0" y2="345.0" stroke="#888" stroke-width="1" stroke-dasharray=""/>
+<circle cx="760.0" cy="345.0" r="3.0" fill="#222" stroke="#222" stroke-width="2"/>
+<text x="760.0" y="446.0" font-size="13" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">aileron (parte móvel)</text>
+<text x="38.0" y="235.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">lado da</text>
+<text x="38.0" y="250.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">fuselagem</text>
+<text x="965.0" y="245.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">ponta</text>
+<circle cx="300.0" cy="478.0" r="6.0" fill="#d22" stroke="#222" stroke-width="2"/>
+<text x="315.0" y="483.0" font-size="13" text-anchor="start" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">ferragens: ligação com a fuselagem e com os montantes</text>
+</svg>

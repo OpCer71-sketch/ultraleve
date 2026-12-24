@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560">
 <rect x="0.0" y="0.0" width="1000.0" height="560.0" fill="#fff" stroke="none" stroke-width="2" rx="0"/>
-<text x="20.0" y="30.0" font-size="18" text-anchor="start" fill="#222" font-weight="bold" font-family="DejaVu Sans,Arial,sans-serif">4. Diagrama elétrico mínimo (12 V)</text>
+<text x="20.0" y="30.0" font-size="18" text-anchor="start" fill="#222" font-weight="bold" font-family="DejaVu Sans,Arial,sans-serif">Diagrama elétrico mínimo (12 V)</text>
 <text x="20.0" y="546.0" font-size="12" text-anchor="start" fill="#a33" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">Seguir os planos do motor. Desligar a chave geral pode parar o motor se a ignição depender da bateria.</text>
 <rect x="40.0" y="90.0" width="130.0" height="60.0" fill="#eef3f9" stroke="#222" stroke-width="2" rx="6"/>
 <text x="105.0" y="117.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">BATERIA</text>
