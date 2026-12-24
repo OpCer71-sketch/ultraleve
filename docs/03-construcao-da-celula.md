@@ -1,12 +1,12 @@
 # Construção da célula
 
-**As medidas são as dos planos do Legal Eagle XL.** Este documento explica como executar, quais materiais aceitar no Brasil e o que inspecionar. Em conflito entre este texto e os planos, valem os planos, salvo decisão escrita do engenheiro.
+**As medidas são as dos planos do Double Eagle.** Este documento explica como executar, quais materiais aceitar no Brasil e o que inspecionar. Em conflito entre este texto e os planos, valem os planos, salvo decisão escrita do engenheiro.
 
 ![](../desenhos/01-tres-vistas.svg)
 
 ## 1. Oficina mínima
 
-- Área coberta de 9 m x 4 m e mesa plana e nivelada de 5 m x 1 m.
+- Área coberta de 10 m x 5 m e mesa plana e nivelada de 5 m x 1 m.
 - Esmerilhadeira, furadeira de bancada, serra tico-tico ou de fita, lixadeira, 30 grampos.
 - TIG ou oxiacetileno. Rebitador, alicate de prensar luvas de cabo, torquímetro.
 - Paquímetro, nível digital, trena, prumo, balança de 0 a 150 kg.
@@ -19,7 +19,7 @@
 | **TIG** | Indicado. Vareta ER70S-2 |
 | **Oxiacetileno** | Indicado, é o método tradicional. Bico pequeno e chama neutra |
 | Eletrodo revestido | **Não usar.** Fura e deixa inclusões em parede fina |
-| MIG de oficina | Não faz falta. Tende a deixar solda fria em tubo fino |
+| MIG | Dispensável, mesmo que haja máquina. Tende a deixar solda fria em tubo fino |
 
 Regras:
 
@@ -36,7 +36,7 @@ Regras:
 
 | Planos | Alternativa no Brasil | Condição |
 |---|---|---|
-| Tubo de aço 4130 | Manter 4130 | O SAE 1020 é bem menos resistente, sobretudo junto à solda. Compensar com parede maior custaria uns 5 kg, toda a margem de peso. Só com recálculo do engenheiro |
+| Tubo de aço 4130 | Manter 4130 | O SAE 1020 é bem menos resistente, sobretudo junto à solda. Compensar com parede maior custaria vários quilos, e só há 11 kg até o limite legal. Só com recálculo do engenheiro |
 | Tubo de alumínio 6061-T6 | 6351-T6 com certificado | Conferir limite de escoamento no certificado. **Perfil de serralheria (6060/6063) não serve** |
 | Spruce (abeto) | Freijó selecionado | Mais denso. Aprovar no ensaio de flexão e refazer a conta de peso |
 | Compensado aeronáutico 1/8" | Compensado naval de 3 mm, colagem fenólica | Aprovar no ensaio de fervura |
@@ -80,7 +80,7 @@ Regras:
 1. Montar as duas laterais na mesa, uma sobre a outra.
 2. Unir com as travessas, usando prumo e linha de centro.
 3. Soldar as ferragens de asa, montante e trem com gabarito. Conferir simetria: máximo de 3 mm.
-4. O berço do motor e a parede de fogo só depois de pesar o motor.
+4. Berço do motor e parede de fogo conforme os planos, conferidos com o motor real no gabarito.
 
 ### 4.6 Trem
 Rodas e freios de moto pequena são aceitáveis se leves. Pneu largo para terra. Eixo novo. Freio independente ou bequilha comandada conforme os planos.

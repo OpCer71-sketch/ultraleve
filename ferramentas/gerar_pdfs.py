@@ -4,7 +4,7 @@ import glob, os, re, subprocess, tempfile, html
 from concurrent.futures import ThreadPoolExecutor
 import markdown
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CSS="""@page{size:A4;margin:18mm 16mm 18mm;@bottom-left{content:"Ultraleve | rev. 1 | preliminar, não liberado para voo";font:8pt sans-serif;color:#777}@bottom-right{content:counter(page) " / " counter(pages);font:8pt sans-serif;color:#777}}
+CSS="""@page{size:A4;margin:18mm 16mm 18mm;@bottom-left{content:"Ultraleve | rev. 2 | preliminar, não liberado para voo";font:8pt sans-serif;color:#777}@bottom-right{content:counter(page) " / " counter(pages);font:8pt sans-serif;color:#777}}
 body{font:10.5pt/1.5 "Noto Sans","DejaVu Sans",sans-serif;color:#1d2329}h1{font-size:23pt;line-height:1.2;color:#123c66;border-bottom:3px solid #c9772b;padding-bottom:6px;margin:0 0 14px}
 h2{font-size:14.5pt;color:#123c66;margin:22px 0 8px;break-after:avoid}h3{font-size:11.5pt;margin:14px 0 4px;break-after:avoid}
 table{border-collapse:collapse;width:100%;margin:10px 0;font-size:9.3pt;line-height:1.35}th{background:#123c66;color:#fff;text-align:left}th,td{border:1px solid #b9c4cf;padding:5px 7px;vertical-align:top}td:empty{height:18px}th:empty{width:62%}tr{break-inside:avoid}thead{display:table-header-group}tr:nth-child(even) td{background:#f5f8fb}

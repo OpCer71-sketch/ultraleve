@@ -1,12 +1,12 @@
 # Caderno de desenhos
 
-Desenhos esquemáticos, para entender o conjunto. **Não meça nem corte peças por eles.** As medidas da célula são as dos planos do Legal Eagle XL.
+Desenhos esquemáticos, para entender o conjunto. **Não meça nem corte peças por eles.** As medidas da célula são as dos planos do Double Eagle.
 
 ![](../desenhos/01-tres-vistas.svg)
 
-![](../desenhos/02-motor-e-reducao.svg)
+![](../desenhos/02-motor-vw.svg)
 
-![](../desenhos/03-eixo-da-helice.svg)
+![](../desenhos/03-comparacao.svg)
 
 ![](../desenhos/04-eletrico.svg)
 

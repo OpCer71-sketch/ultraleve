@@ -1,98 +1,112 @@
 # Guia mestre do projeto
 
-Comece por aqui. Este documento resume as decisões, a ordem de trabalho e o que ainda está em aberto.
+Revisão 2: avião e motor trocados para operar a cerca de 900 m de altitude, no sul de Minas.
 
 ## 1. A decisão
 
-**Construir a célula do Legal Eagle XL pelos planos originais e adaptar um motor de moto Honda NX4 Falcon 400 carburado.**
+**Construir o Double Eagle pelos planos originais, com motor VW a ar ampliado para 1835 cc, e voar sozinho nele.**
 
-| Por quê | Evidência |
+O Double Eagle é o irmão maior do Legal Eagle XL, do mesmo projetista. Foi feito para dois ocupantes e 408 kg. Com uma pessoa, voa com cerca de 309 kg. Essa sobra é o que faltava ao projeto anterior.
+
+![](../desenhos/03-comparacao.svg)
+
+| Problema da revisão 1 | Como fica agora |
 |---|---|
-| Avião simples, já construído e voado por amadores | Planos à venda; projeto de Leonard Milholland |
-| Leva o piloto pedido, com folga | Fabricante informa piloto de até 125 kg e peso máximo de 261 kg |
-| Asa já ensaiada | A revista Kitplanes relata ensaio do projetista a +6 g sem deformação permanente |
-| Barato | Planos por US$ 85. O fabricante estima US$ 4.000 a 6.000 nos EUA, conforme a habilidade de garimpar peças |
-| O motor de moto combina | A Falcon tem cerca de 30 cv, a mesma faixa do meio-VW original, é arrefecida a ar e é comum em desmanche |
+| Subia 0,9 m/s a 900 m e 30 °C | **1,5 m/s** na hipótese conservadora, 2,6 na otimista |
+| Só 5 kg de folga até o peso máximo | 99 kg de folga estrutural |
+| Redução por corrente, inventada e sem histórico | **Sem redução**: hélice direto no motor |
+| Berço do motor e CG a projetar | Já resolvidos nos planos, para este motor |
+| Motor de moto adaptado | Motor previsto pelo projetista e coberto pelos planos |
 
-Um projeto totalmente próprio exigiria provar a asa, a fuselagem, a cauda e a ausência de vibração aeroelástica. Isso custa mais do que os planos e é onde amadores mais erram.
+Os planos custam **US$ 95**, ou US$ 220 com os vídeos, em legaleagleairplane.com/shop. Têm direitos autorais e não estão neste repositório. **As medidas de construção são as dos planos.**
 
-**Os planos têm direitos autorais e não estão neste repositório.** Compre em legaleagleairplane.com/shop. As medidas de construção da célula são as dos planos. Esta documentação cobre o que eles não cobrem: motor de moto, redução, verificação de cargas, materiais no Brasil, ensaios, operação e legislação.
+## 2. O preço da mudança
 
-## 2. Números principais
+- **Custa mais.** O fabricante estima US$ 7.000 a 15.000 nos EUA, contra US$ 4.000 a 6.000 do XL.
+- **O limite legal de 200 kg vazio fica perto.** O publicado é 175 kg. Com 14 kg de margem, 189 kg. Restam 11 kg.
+- **O VW 1600 de fábrica não basta**: 0,3 m/s a 30 °C. É preciso o kit de cilindros de 92 mm e a usinagem do cárter e dos cabeçotes.
+- **Gasta mais:** cerca de 12 L/h.
+
+## 3. Números principais
 
 | Item | Valor | Origem |
 |---|---|---|
-| Asa | 8,00 m x 1,397 m = 11,18 m² | fabricante |
-| Peso máximo de decolagem | 261 kg | fabricante |
-| Peso vazio previsto | 137 kg | estimativa |
-| Grupo motopropulsor completo | **no máximo 66 kg** (tanque cheio) | cálculo |
-| Estol | 58 km/h | cálculo (o publicado, 43 km/h, é otimista) |
-| Cruzeiro | 75 a 80 km/h | cálculo |
-| Subida, nível do mar, dia padrão | 1,8 m/s | cálculo calibrado |
-| Subida, 300 m e 30 °C | 1,2 m/s | cálculo calibrado |
-| Autonomia a 80 km/h, com 30 min de reserva | 1,8 h | cálculo |
-| Pista de terra recomendada | **600 m**, com cabeceiras livres | cálculo com margem de 1,5 |
+| Asa | 8,61 m x 1,397 m, 11,8 m² | fabricante |
+| Peso máximo de projeto | 408 kg, a 4 g | fabricante |
+| Peso máximo adotado aqui | 330 kg | decisão do projeto |
+| Decolagem: piloto de 100 kg e 20 L | 309 kg | cálculo |
+| Subida a 900 m, 20 °C / 30 °C | 1,7 / 1,5 m/s | cálculo conservador |
+| Estol | 61 km/h indicada | cálculo |
+| Cruzeiro | 80 a 85 km/h indicada | cálculo |
+| Pista de terra a 900 m, 30 °C | **600 m**, cabeceiras livres | cálculo com margem de 1,5 |
+| Autonomia com 20 L / 38 L, mais 30 min de reserva | 1,0 h / 2,4 h | cálculo |
 
-O modelo de cálculo foi calibrado para reproduzir a subida publicada do Legal Eagle original. Ainda assim, trate os números como previsão com erro de 20% ou mais até haver ensaio.
+## 4. O teste que decide tudo
 
-## 3. Ordem de trabalho com o mínimo de gasto
+**Medir a tração do motor em bancada antes de construir o avião.**
 
-Cada etapa só começa se a anterior passou. As mais baratas, que podem reprovar o projeto, vêm primeiro.
+A 900 m e 20 °C, a tração parada precisa ser de **98 kgf ou mais**. Os relatos encontrados para VW em tração direta vão de 91 a 113 kgf ao nível do mar, e a meta equivale a 112 kgf. Ou seja: **a meta fica no alto da faixa relatada, e este é o maior risco técnico do projeto.** Se o motor não alcançar:
+
+1. Ajustar passo e diâmetro da hélice com o fabricante e repetir.
+2. Usar redução por correia comercial para VW, com hélice maior, refazendo peso e CG.
+3. Aliviar peso, ou operar em pista mais baixa.
+
+## 5. Ordem de trabalho com o mínimo de gasto
 
 | Etapa | O que fazer | Só avance se |
 |---|---|---|
-| 1 | Comprar e estudar os planos. Iniciar a instrução de voo | Os planos foram lidos por inteiro |
-| 2 | Achar o engenheiro responsável e mostrar os planos e o documento 01 | Ele aceitou revisar |
-| 3 | Comprar o motor com nota fiscal e **pesar** | Grupo motopropulsor projetado até 66 kg |
-| 4 | Recondicionar o motor, montar a redução e ensaiar em bancada | 10 h aprovadas e tração de pelo menos 91 kgf |
-| 5 | Soldar corpos de prova e ensaiar madeira e cola | Todos aprovados (documento 05) |
-| 6 | Cauda, comandos, nervuras e longarinas | Inspeção aprovada antes de fechar cada peça |
+| 1 | Comprar os planos do avião. Iniciar a instrução de voo | Planos lidos por inteiro |
+| 2 | Achar o engenheiro responsável | Aceitou revisar |
+| 3 | Comprar o motor VW a ar com nota fiscal | Aprovado na inspeção do documento 04 |
+| 4 | Montar o 1835 e ensaiar em bancada | 10 h aprovadas e tração mínima atingida |
+| 5 | Corpos de prova de solda, madeira e cola | Todos aprovados |
+| 6 | Cauda, comandos, nervuras e longarinas | Inspeção antes de fechar |
 | 7 | Fuselagem, trem e berço do motor | Soldas inspecionadas |
-| 8 | Montagem sem tela e ensaio estático a 4 g | Sem deformação permanente |
-| 9 | Entelagem, instalação final, pesagem e CG | CG e peso dentro dos limites |
+| 8 | Ensaio estático da asa a 4 g | Sem deformação permanente |
+| 9 | Entelagem, instalação, pesagem e CG | Vazio até 200 kg e CG na faixa |
 | 10 | Cadastro, táxi e primeiro voo por piloto experiente | Documentos 06 e 07 cumpridos |
 
-**Se a etapa 4 reprovar, você gastou só o motor e a redução.** Por isso ela vem antes da célula.
+Fazer o motor primeiro também é a recomendação do projetista. **Se a etapa 4 reprovar, o prejuízo é só o motor, que tem valor de revenda.**
 
-## 4. O que ainda não está resolvido
+## 6. Voar na região de serra
 
-1. Peso real do motor Falcon: não há dado publicado confiável. Os 42 kg usados são hipótese.
-2. Relações de câmbio da Falcon: a fonte encontrada não é confirmada. Medir (documento 02).
-3. Desenho do berço do motor: depende dos furos reais do motor e dos planos. As cargas estão no documento 01.
-4. Limites de CG: valem os dos planos. A faixa usada aqui é provisória.
-5. Processo de solda disponível. Sem MIG não há problema: os indicados são TIG ou oxiacetileno (documento 03).
-6. Texto vigente do RBAC 103 após a Resolução 782/2025: conferir na ANAC.
+- Vento em morro cria correntes descendentes que podem superar 1,5 m/s. **Voar com vento de até 15 km/h**, no início da manhã, longe das encostas e nunca a sotavento de morro.
+- A altitude do terreno, o comprimento e as cabeceiras da pista ainda precisam ser informados. A subida é de cerca de 7 m a cada 100 m percorridos: um morro na cabeceira pode inviabilizar o local.
+- São Lourenço consta com pista asfaltada de 1.300 m, a 875 m de altitude. É a melhor opção da região para os primeiros voos, se a operação for autorizada.
 
-## 5. Riscos principais
+## 7. Um ou dois ocupantes
 
-| Risco | Consequência | Como tratar |
-|---|---|---|
-| **Piloto sem formação** | Principal causa de morte neste tipo de projeto | Instrução em avião de dois lugares antes. O avião tem um só lugar: não há como aprender nele |
-| Parada do motor | Pouso forçado | Voar sempre com campo de pouso ao alcance |
-| Quebra de corrente ou eixo | Perda de tração, peças soltas | Peças novas, proteção de aço, inspeção a cada 5 h |
-| Avião pesado demais | Subida insuficiente | Pesar tudo, peça por peça |
-| Solda ou colagem ruim | Quebra em voo | Corpos de prova e ensaio a 4 g |
-| Vibração do monocilíndrico | Trincas | Coxins, contrapinos, inspeções frequentes |
+Este projeto é para **uma pessoa**. O avião tem dois lugares nos planos, mas com duas pessoas a 900 m a subida calculada é de 0,3 a 0,6 m/s: **proibido**. Deixe o segundo banco fora e o cinto do lado removido. Sentar de um só lado desequilibra um pouco o avião para esse lado: siga os planos para o voo solo.
 
-## 6. Documentos
+## 8. O que ainda não está resolvido
 
-| Nº | Documento |
+1. Tração real do motor: seção 4.
+2. Limites de CG e VNE do Double Eagle: não publicados. Estão nos planos ou devem ser pedidos ao fabricante.
+3. Ensaio da asa: o fabricante informa 4 g. Não achei relatório de ensaio do Double Eagle. O ensaio próprio é obrigatório.
+4. Dados reais da pista.
+5. Texto vigente do RBAC 103 após a Resolução 782/2025.
+
+## 9. Riscos principais
+
+| Risco | Como tratar |
 |---|---|
-| 00 | Guia mestre |
-| 01 | Memorial de cálculo |
-| 02 | Motor e redução |
-| 03 | Construção da célula |
-| 04 | Lista de materiais e compra em desmanche |
-| 05 | Ensaios e controle de qualidade, com fichas |
-| 06 | Manual de voo e manutenção |
-| 07 | Legislação e formação do piloto |
-| 08 | Caderno de desenhos |
+| **Piloto sem formação**, o maior risco | Instrução em avião de dois lugares, com instrutor. Documento 07 |
+| Relevo e vento | Limites da seção 6 |
+| Parada do motor | Campo de pouso sempre ao alcance |
+| Tração insuficiente | Ensaio antes de construir |
+| Peso acima do legal | Pesar cada peça |
+| Solda ou colagem ruim | Corpos de prova e ensaio a 4 g |
 
-## 7. Fontes
+## 10. Documentos
 
-- Fabricante: legaleagleairplane.com/legal-eagle-xl e legaleagleairplane.com/shop
-- Kitplanes, "Legal Eagle XL": kitplanes.com/legal-eagle-xl
-- Wikipedia, "Milholland Legal Eagle"
-- Aerodesporto Brasil: aerodesportobrasil.com.br/aeronave-rbac-103
-- ANAC: página "Ultraleves Motorizados (regidos pelo RBAC nº 103)" e IS 103-001
-- Honda Falcon: motorcyclespecs.co.za. Suzuki GS500: manualslib.com
+00 Guia mestre. 01 Memorial de cálculo. 02 Motor VW. 03 Construção da célula. 04 Materiais e desmanche. 05 Ensaios. 06 Manual de voo e manutenção. 07 Legislação e formação. 08 Desenhos.
+
+A versão anterior (Legal Eagle XL com Falcon 400) está guardada no Git, na marca `v1-legal-eagle-xl`.
+
+## 11. Fontes
+
+- Fabricante: legaleagleairplane.com/double-eagle, /shop e página de motores
+- Aeropedia: aeropedia.com.au/content/milholland-double-eagle (subida de 500 ft/min)
+- Kitplanes, guia de motores VW de 2023; fórum homebuiltairplanes.com (tração de VW direto)
+- Aerodesporto Brasil e ANAC (RBAC 103, IS 103-001)
+- emsampa.com.br (aeroporto de São Lourenço)

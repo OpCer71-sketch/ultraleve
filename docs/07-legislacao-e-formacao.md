@@ -7,8 +7,8 @@ O avião se enquadra como veículo ultraleve motorizado do **RBAC 103**.
 | Exigência | Limite | Este projeto |
 |---|---|---|
 | Uso | Só desporto e recreação | atende |
-| Peso vazio | até 200 kg | 137 kg previstos |
-| Velocidade máxima nivelada (VH) | até 100 nós CAS (185 km/h) | cerca de 88 km/h |
+| Peso vazio | até 200 kg | 189 kg previstos: **margem de só 11 kg** |
+| Velocidade máxima nivelada (VH) | até 100 nós CAS (185 km/h) | cerca de 100 km/h |
 
 **Atenção:** o texto consultado é o da edição original do RBAC 103. Um manual de 2026 cita mudanças pela Resolução 782/2025, e o texto consolidado não foi localizado. **Baixe a versão vigente no site da ANAC antes de cadastrar.** Este resumo não é parecer jurídico.
 
@@ -30,7 +30,7 @@ O avião se enquadra como veículo ultraleve motorizado do **RBAC 103**.
 2. Fazer o cadastro de aerodesportista e a avaliação de conhecimentos.
 3. Cadastrar o avião no sistema da ANAC: sistemas.anac.gov.br/Aerodesporto103
 4. Em fabricante, informar **"amador"** e o nome do construtor.
-5. Enviar fotos, declaração de uso pretendido e declaração de peso máximo de decolagem (261 kg), com firma reconhecida ou certificado digital.
+5. Enviar fotos, declaração de uso pretendido e declaração de peso máximo de decolagem (330 kg), com firma reconhecida ou certificado digital.
 6. Pagar a taxa da associação. O valor publicado é de R$ 100,00 por serviço.
 7. Aplicar a identificação conforme a IS 103-001.
 8. Consultar o DECEA e a associação sobre o espaço de voo da pista (ICA 100-3 e ICA 100-12).
@@ -44,7 +44,7 @@ Contrate engenheiro aeronáutico, ou mecânico com experiência em aeronaves, re
 
 ## 5. Formação do piloto
 
-**Este avião só tem um lugar: não há como aprender a pilotar nele. A primeira vez que alguém sem formação o tirar do chão será, muito provavelmente, um acidente.** A lei não exigir habilitação não muda isso.
+**Este avião não serve para aprender: a 900 m de altitude ele não tem potência para levar aluno e instrutor. A primeira vez que alguém sem formação o tirar do chão será, muito provavelmente, um acidente.** A lei não exigir habilitação não muda isso.
 
 Quem ainda não pilota deve começar a instrução já. Ela corre em paralelo com a construção.
 
@@ -62,7 +62,7 @@ Escolha escola com aeronave de asa fixa. Paramotor e trike têm comandos diferen
 
 ## 6. A pista
 
-- 600 m x 20 m, terra compactada, sem buracos, pedras ou cupinzeiros.
+- 600 m x 20 m a 900 m de altitude, terra compactada, sem buracos, pedras ou cupinzeiros.
 - Cabeceiras livres: sem fios, árvores ou casas nos 300 m seguintes, com área de pouso de emergência.
 - Alinhada ao vento predominante. Biruta visível.
 - Animais e pessoas afastados. Extintor e acesso para ambulância.

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560">
 <rect x="0.0" y="0.0" width="1000.0" height="560.0" fill="#fff" stroke="none" stroke-width="2" rx="0"/>
 <text x="20.0" y="30.0" font-size="18" text-anchor="start" fill="#222" font-weight="bold" font-family="DejaVu Sans,Arial,sans-serif">4. Diagrama elétrico mínimo (12 V)</text>
-<text x="20.0" y="546.0" font-size="12" text-anchor="start" fill="#a33" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">Adaptar ao chicote do motor comprado. Nenhum intertravamento da moto pode cortar a ignição em voo.</text>
+<text x="20.0" y="546.0" font-size="12" text-anchor="start" fill="#a33" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">Seguir os planos do motor. Desligar a chave geral pode parar o motor se a ignição depender da bateria.</text>
 <rect x="40.0" y="90.0" width="130.0" height="60.0" fill="#eef3f9" stroke="#222" stroke-width="2" rx="6"/>
 <text x="105.0" y="117.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">BATERIA</text>
 <text x="105.0" y="133.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">12 V selada</text>
@@ -28,8 +28,8 @@
 <text x="845.0" y="217.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">RELÉ DE PARTIDA</text>
 <text x="845.0" y="233.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">(bobina e botão)</text>
 <rect x="40.0" y="220.0" width="150.0" height="60.0" fill="#eef3f9" stroke="#222" stroke-width="2" rx="6"/>
-<text x="115.0" y="247.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">ESTATOR</text>
-<text x="115.0" y="263.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">do motor</text>
+<text x="115.0" y="247.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">ALTERNADOR</text>
+<text x="115.0" y="263.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">dos planos</text>
 <rect x="240.0" y="220.0" width="150.0" height="60.0" fill="#eef3f9" stroke="#222" stroke-width="2" rx="6"/>
 <text x="315.0" y="247.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">REGULADOR</text>
 <text x="315.0" y="263.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">RETIFICADOR</text>
@@ -38,11 +38,11 @@
 <line x1="315.0" y1="185.0" x2="400.0" y2="185.0" stroke="#c22" stroke-width="3" stroke-dasharray=""/>
 <line x1="400.0" y1="185.0" x2="400.0" y2="120.0" stroke="#c22" stroke-width="3" stroke-dasharray=""/>
 <rect x="40.0" y="370.0" width="150.0" height="60.0" fill="#eef3f9" stroke="#222" stroke-width="2" rx="6"/>
-<text x="115.0" y="397.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">CDI original</text>
-<text x="115.0" y="413.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">da moto</text>
+<text x="115.0" y="397.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">IGNIÇÃO</text>
+<text x="115.0" y="413.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">conforme os planos</text>
 <rect x="240.0" y="370.0" width="150.0" height="60.0" fill="#eef3f9" stroke="#222" stroke-width="2" rx="6"/>
-<text x="315.0" y="397.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">BOBINA</text>
-<text x="315.0" y="413.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">e vela nova</text>
+<text x="315.0" y="397.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">VELAS</text>
+<text x="315.0" y="413.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">novas</text>
 <line x1="190.0" y1="400.0" x2="240.0" y2="400.0" stroke="#b80" stroke-width="3" stroke-dasharray=""/>
 <rect x="440.0" y="340.0" width="210.0" height="50.0" fill="#eef3f9" stroke="#222" stroke-width="2" rx="6"/>
 <text x="545.0" y="362.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">CHAVE DE CORTE 1</text>
@@ -55,10 +55,8 @@
 <line x1="650.0" y1="365.0" x2="700.0" y2="365.0" stroke="#333" stroke-width="3" stroke-dasharray=""/>
 <line x1="650.0" y1="435.0" x2="700.0" y2="435.0" stroke="#333" stroke-width="3" stroke-dasharray=""/>
 <line x1="700.0" y1="365.0" x2="700.0" y2="490.0" stroke="#333" stroke-width="3" stroke-dasharray=""/>
-<text x="720.0" y="430.0" font-size="12" text-anchor="start" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">massa: fio de corte conforme o CDI</text>
+<text x="720.0" y="430.0" font-size="12" text-anchor="start" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">massa: corte conforme a ignição usada</text>
 <text x="545.0" y="325.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">qualquer uma das duas para o motor</text>
-<text x="720.0" y="340.0" font-size="12" text-anchor="start" fill="#a33" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">RETIRAR: sensor de cavalete lateral,</text>
-<text x="720.0" y="358.0" font-size="12" text-anchor="start" fill="#a33" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">de embreagem e de ponto morto</text>
 <line x1="115.0" y1="370.0" x2="115.0" y2="320.0" stroke="#c22" stroke-width="3" stroke-dasharray=""/>
 <line x1="115.0" y1="320.0" x2="410.0" y2="320.0" stroke="#c22" stroke-width="3" stroke-dasharray=""/>
 <line x1="410.0" y1="320.0" x2="410.0" y2="170.0" stroke="#c22" stroke-width="3" stroke-dasharray=""/>

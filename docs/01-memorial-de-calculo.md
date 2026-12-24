@@ -1,138 +1,103 @@
 # Memorial de cálculo
 
-Todos os números saem de `calculo/dimensionamento.py`. Mude as hipóteses no início do arquivo e rode de novo. A saída completa está no Anexo A.
+Todos os números saem de `calculo/dimensionamento.py`. A saída completa está no Anexo A. Verificação preliminar: não substitui a revisão de um engenheiro habilitado.
 
 ## 1. Método e validade
 
-- Arrasto parabólico: CD = 0,085 + CL²/(π · A · 0,75). Asa retangular, CLmax 1,45.
-- Potência corrigida pela densidade do ar (fórmula de Gagg e Ferrar).
-- **Validação:** com hélice direta e rendimento de 0,47, o modelo dá 1,6 m/s para o Legal Eagle original. O publicado é 1,5 m/s. O arrasto e o rendimento foram ajustados para isso.
-- O estol publicado para o XL (43 km/h) exigiria CLmax de 2,56, impossível para uma asa sem flapes. Adotado: **58 km/h**.
+- Arrasto: CD = 0,085 + CL²/(π · A · 0,75). CLmax de 1,45. Potência corrigida pela densidade do ar.
+- **Comparação com o publicado:** o Double Eagle, a 408 kg, sobe 2,5 m/s segundo a Aeropedia. O modelo dá 1,8 m/s com rendimento de hélice de 0,47 e 0,8 m/s com 0,38. As duas hipóteses são, portanto, mais pessimistas que o publicado.
+- **Este memorial usa a pior, 0,38**, porque ela combina com relatos de tração de motores VW em tração direta.
+- O estol publicado, 56 km/h, não fecha com a asa. Calculado: 70 km/h a 408 kg. Usar o calculado.
 
-Estes cálculos são uma verificação preliminar. Não substituem a revisão de um engenheiro habilitado.
+## 2. Alternativas a 900 m de altitude
 
-## 2. Orçamento de peso
+Piloto de 100 kg. Double Eagle com 20 L, Legal Eagle XL com 10 L. Mínimo do projeto: 1,2 m/s.
 
-| Grupo | Massa (kg) | Situação |
-|---|---|---|
-| Asas (2 painéis) | 28 | Kitplanes: cerca de 30 lb por painel |
-| Montantes | 5 | estimativa |
-| Fuselagem | 18 | estimativa |
-| Empenagem | 5 | estimativa |
-| Trem principal | 9 | estimativa |
-| Comandos | 2 | estimativa |
-| Banco, cinto, painel | 3 | estimativa |
-| Tanque e linhas | 2 | estimativa |
-| Margem de construção | 4 | reserva |
-| Motor Falcon | 42 | **hipótese, pesar** |
-| Redução, eixo, hélice, berço, escape, bateria, óleo | 19 | **hipótese, pesar** |
-| **Vazio** | **137** | limite legal: 200 |
-| Piloto vestido | 100 | requisito |
-| Equipamento | 5 | |
-| Gasolina, 19 L | 14 | |
-| **Decolagem** | **256** | máximo: 261 |
-
-Sobram 5 kg. **Cada grama conta.** O limite para o grupo motopropulsor é 66 kg com tanque cheio ou 72 kg com 10 L.
-
-## 3. Escolha do motor
-
-| Motor | Conjunto (kg) | Decolagem (kg) | Subida ao nível do mar, 15 °C | Subida a 300 m, 30 °C | Resultado |
+| Opção | Peso / máximo | Subida 20 °C | Subida 30 °C | Pista x 1,5, 30 °C | Resultado |
 |---|---|---|---|---|---|
-| **Honda NX4 Falcon 400** | 61 | 256 | 1,8 m/s | 1,2 m/s | **Escolhido** |
-| Suzuki GS500 | 76 | 271 | 3,0 m/s | 2,3 m/s | Acima do peso máximo. Só serve se o conjunto real couber em 66 kg, ou 72 kg voando com 10 L |
-| 250 cc (Twister, Fazer) | 50 | 245 | 0,7 m/s | 0,2 m/s | **Reprovado: não sobe com segurança** |
+| Legal Eagle XL + Falcon 400 | 249 / 261 kg | 1,1 | 0,9 | 682 m | Reprovado |
+| Legal Eagle XL + GS500 | 264 / 261 kg | 2,2 | 1,9 | 396 m | Acima do peso |
+| Double Eagle + VW 1600 original | 309 / 408 kg | 0,5 | 0,3 | 2.012 m | Reprovado |
+| **Double Eagle + VW 1835, conservador** | 309 / 408 kg | **1,7** | **1,5** | 563 m | **Escolhido** |
+| Double Eagle + VW 1835, otimista | 309 / 408 kg | 2,9 | 2,6 | 360 m | Referência |
+| Double Eagle + GS500 com redução | 309 / 408 kg | 1,4 | 1,2 | 648 m | No limite; reserva |
 
-Motores de 125 a 300 cc não servem, por mais fáceis que sejam de achar. A Falcon tem a mesma classe de potência do motor original, e por isso a subida é modesta. Critério de operação: **não voar se a subida prevista for menor que 1,2 m/s.** Isso limita o avião a pistas de até uns 300 m de altitude em dia quente.
+O Cabin Eagle, do mesmo fabricante, pesa 221 kg vazio e passa do limite legal de 200 kg.
 
-## 4. Desempenho com a Falcon a 261 kg
+## 3. Peso
 
-| Pista a 300 m, 30 °C, sem vento | Corrida no solo | Até 15 m de altura | Pista com margem 1,5 |
-|---|---|---|---|
-| Terra batida | 110 m | 366 m | 549 m |
-| Terra fofa ou grama | 125 m | 381 m | 572 m |
-| Grama alta ou terra mole | 153 m | 409 m | 614 m |
+| Item | kg |
+|---|---|
+| Vazio publicado (célula e motor) | 175 |
+| Margem de construção | 14 |
+| **Vazio previsto** (limite legal: 200) | **189** |
+| Piloto vestido | 100 |
+| Equipamento | 5 |
+| Gasolina, 20 L | 15 |
+| **Decolagem** | **309** |
+| Com tanque cheio, 38 L | 322 |
+| Máximo adotado | 330 |
+| Máximo de projeto do fabricante | 408 |
 
-- Tração estática prevista: 987 N (101 kgf). Mínimo aceitável no ensaio: 91 kgf.
-- Planeio sem motor: 6,3:1 a 67 km/h. A hélice parada piora isso em cerca de 20%: de 100 m de altura, alcance de uns 500 m sem vento.
-- Consumo a 80 km/h: 7,8 L/h.
+## 4. Desempenho conservador
+
+| Peso | Campo | Subida | Corrida no solo | Até 15 m de altura | Pista x 1,5 |
+|---|---|---|---|---|---|
+| 309 kg | nível do mar, 15 °C | 2,6 m/s | 94 m | 204 m | 307 m |
+| 309 kg | 900 m, 15 °C | 1,8 m/s | 133 m | 302 m | 454 m |
+| 309 kg | 900 m, 25 °C | 1,6 m/s | 150 m | 349 m | 523 m |
+| 309 kg | 900 m, 30 °C | 1,5 m/s | 159 m | 375 m | 563 m |
+| 309 kg | 1.200 m, 25 °C | 1,3 m/s | 171 m | 412 m | 618 m |
+| 330 kg | 900 m, 25 °C | 1,2 m/s | 188 m | 466 m | 699 m |
+| 330 kg | 900 m, 30 °C | 1,1 m/s | 200 m | 510 m | 765 m |
+| 375 kg (dois ocupantes) | 900 m, 25 °C | 0,4 m/s | 305 m | 1.133 m | **proibido** |
+
+Terra fofa ou grama, sem vento. **Acima de 25 °C, a 900 m, não passar de 309 kg.**
+
+- Teto prático com potência contínua: 2.060 m em dia padrão e 1.540 m em dia quente, a partir do nível do mar.
+- Velocidade máxima nivelada a 900 m: cerca de 90 km/h indicada.
+- Planeio: 6,6:1 a 69 km/h. Com a hélice parada, cerca de 5,3:1.
+- Consumo a 80 km/h: 12 L/h.
 
 ## 5. Envelope de voo
 
-Fatores limite: +4 g e -2 g. Fator de segurança de 1,5, ou seja, +6 g e -3 g no último. Uma rajada de 7,5 m/s na VNE produz +2,5 g, dentro do limite.
+Limite de +4 g e -2 g; último de +6 g e -3 g. Os 4 g do fabricante, a 408 kg, equivalem a 5,3 g de sustentação a 309 kg. **Não use essa folga para manobrar:** o motor, o banco e as ferragens continuam limitados a 4 g. A rajada de 7,5 m/s a 129 km/h dá +2,5 g.
 
 ![](../desenhos/06-envelope-vn.svg)
 
-## 6. Cargas na asa e nos montantes
+## 6. Cargas na asa e nos montantes, a 330 kg
 
-A posição exata do montante está nos planos. Use a linha correspondente. Valores **por lado**:
+Valores últimos, **por lado**, somando as duas longarinas. A posição do montante está nos planos.
 
-| Fator | Distância do montante à raiz | Momento na longarina, no ponto do montante | Força total nos montantes | Compressão na longarina |
+| Fator | Montante até a raiz | Momento na longarina | Força nos montantes | Compressão na longarina |
 |---|---|---|---|---|
-| +6 g último | 2,0 m | 3.427 N·m | 12.930 N (1.318 kgf) | 10.964 N |
-| +6 g último | 2,2 m | 2.776 N·m | 12.611 N (1.285 kgf) | 10.964 N |
-| +6 g último | 2,4 m | 2.194 N·m | 12.362 N (1.260 kgf) | 10.964 N |
-| -3 g último | 2,0 m | -1.714 N·m | -6.465 N | -5.482 N |
-| -3 g último | 2,2 m | -1.388 N·m | -6.305 N | -5.482 N |
-| -3 g último | 2,4 m | -1.097 N·m | -6.181 N | -5.482 N |
+| +6 g | 2,2 m | 4.529 N·m | 17.428 N (1.777 kgf) | 15.153 N |
+| +6 g | 2,4 m | 3.709 N·m | 17.085 N (1.742 kgf) | 15.153 N |
+| +6 g | 2,6 m | 2.971 N·m | 16.813 N (1.714 kgf) | 15.153 N |
+| -3 g | 2,2 m | -2.264 N·m | -8.714 N | -7.576 N |
+| -3 g | 2,4 m | -1.854 N·m | -8.542 N | -7.576 N |
+| -3 g | 2,6 m | -1.486 N·m | -8.407 N | -7.576 N |
 
-Momentos e forças somam as duas longarinas. Em ângulo de ataque alto, considerar 70% na dianteira.
+Use o tubo de montante e o **contramontante** dos planos. Sem o contramontante, o montante pode flambar em carga negativa.
 
-### Flambagem do montante em carga negativa
+## 7. Motor, berço e trem
 
-Montante dianteiro com 65% da carga: 4.098 N de compressão, comprimento de 2,53 m, tubo de alumínio 6061-T6.
-
-| Tubo (diâmetro x parede) | Sem contramontante | Com contramontante no meio |
-|---|---|---|
-| 38,1 x 1,65 mm | 3.340 N: **flamba** | 13.358 N |
-| 44,5 x 1,65 mm | 5.423 N | 21.690 N |
-| 50,8 x 1,65 mm | 8.180 N | 32.721 N |
-
-O contramontante faz parte da estrutura. **Nunca voar sem ele.** Use o tubo dos planos.
-
-## 7. Redução e eixo
-
-| Item | Resultado |
+| Item | Valor |
 |---|---|
-| Relação alvo | 2,7 a 2,85:1, com hélice de 2.100 a 2.230 rpm a 6.000 rpm do motor |
-| Velocidade da ponta da hélice (1,60 m) | 176 a 187 m/s, adequada |
-| Torque médio na hélice | 86 N·m |
-| Torque de pico (hipótese: 3 vezes) | 257 N·m |
-| Força na corrente | 1.986 N média, 5.958 N de pico |
-| Tensão no eixo de 30 mm com concentração | 281 MPa |
-| Vida do rolamento 6206 (L10) | 2.583 h |
-
-O aço SAE 4140 beneficiado escoa bem acima de 600 MPa, o que dá fator maior que 2 no escoamento. **A vida em fadiga e a vibração torcional não foram calculadas.** Por isso existem o ensaio de 10 h e a inspeção do eixo por líquido penetrante.
+| Torque médio na hélice, 3.400 rpm | 126 N·m |
+| Ponta da hélice de 1,57 m a 3.400 rpm | 279 m/s: não aumentar o diâmetro |
+| Berço, vertical a 6 g (motopropulsor de 85 kg) | 5.003 N |
+| Berço, lateral a 2 g | 1.668 N |
+| Berço, frontal a 9 g | 7.505 N |
+| Trem, energia a 1,5 m/s | 371 J |
 
 ## 8. Centro de gravidade
 
-Referência: bordo de ataque da asa. Positivo para trás. Faixa provisória: 20% a 30% da corda. **Prevalece a faixa dos planos.**
+O motor é o previsto nos planos, na posição prevista. **Siga a faixa de CG dos planos** e confira pela pesagem do documento 05. Não calculei os braços porque o fabricante não os publica.
 
-| Condição | Peso | CG |
-|---|---|---|
-| Piloto 100 kg, 19 L | 256 kg | 27,0% |
-| Piloto 100 kg, 2 L | 243 kg | 26,5% |
-| Piloto 70 kg, 19 L | 226 kg | 23,7% |
-| Piloto 70 kg, 2 L | 213 kg | 23,0% |
-| Piloto 55 kg, 2 L | 198 kg | 20,9% |
+## 9. O que este memorial não cobre
 
-- O CG do grupo motopropulsor deve ficar cerca de **0,94 m à frente** do bordo de ataque. Ajuste pelo comprimento do berço, depois de pesar o motor.
-- Cada quilo a mais no motor leva o CG 0,37% da corda para a frente.
-
-## 9. Berço do motor e trem
-
-| Caso (carga última, motopropulsor de 61 kg) | Valor |
-|---|---|
-| Vertical, 6 g | 3.590 N |
-| Lateral, 2 g | 1.197 N |
-| Frontal, 9 g (acidente: o motor não pode vir para o piloto) | 5.386 N |
-| Tração x 1,5 | 1.480 N |
-| Torque | 386 N·m |
-
-Combinar vertical, tração e torque. Trem: absorver 293 J (toque a 1,5 m/s). Com eficiência de 0,5 e 3 g, são necessários 98 mm de curso.
-
-## 10. O que este memorial não cobre
-
-Fuselagem e ferragens (cobertas pelos planos, para o motor original), desenho final do berço, vibração torcional, vibração aeroelástica com o motor novo, fadiga e qualidades de voo. O engenheiro responsável deve avaliar esses itens, principalmente o efeito do motor diferente sobre a fuselagem.
+Fuselagem, ferragens e berço (cobertos pelos planos), fadiga, vibração do conjunto motor e hélice, vibração aeroelástica e qualidades de voo.
 
 ## Anexo A. Saída completa do programa
 

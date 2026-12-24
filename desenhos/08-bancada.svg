@@ -22,6 +22,6 @@
 <rect x="870.0" y="240.0" width="26.0" height="150.0" fill="#999" stroke="#222" stroke-width="2" rx="0"/>
 <text x="883.0" y="228.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">poste ou trator</text>
 <text x="500.0" y="415.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">carrinho livre, piso nivelado, corrente de segurança frouxa em paralelo com a balança</text>
-<text x="560.0" y="110.0" font-size="15" text-anchor="start" fill="#222" font-weight="bold" font-family="DejaVu Sans,Arial,sans-serif">meta: 101 kgf   |   mínimo aceitável: 91 kgf</text>
-<text x="560.0" y="135.0" font-size="12" text-anchor="start" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">motor quente, rotação máxima, vento calmo</text>
+<text x="560.0" y="110.0" font-size="15" text-anchor="start" fill="#222" font-weight="bold" font-family="DejaVu Sans,Arial,sans-serif">a 900 m e 20 °C: mínimo de 98 kgf</text>
+<text x="560.0" y="135.0" font-size="12" text-anchor="start" fill="#222" font-weight="normal" font-family="DejaVu Sans,Arial,sans-serif">ao nível do mar, 15 °C: mínimo de 112 kgf</text>
 </svg>
