@@ -1,5 +1,8 @@
 # Voo e manutenção
 
+![O avião em voo](../imagens/aviao-em-voo.jpg)
+*Ilustração gerada por IA. Não usar como referência de construção.*
+
 Versão preliminar, com valores calculados. Depois dos ensaios em voo, substitua pelos medidos.
 
 ## 1. Limites

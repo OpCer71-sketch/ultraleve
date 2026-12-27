@@ -72,6 +72,9 @@
 
 ## 5. Fuselagem
 
+![Construção na garagem](../imagens/construcao-na-garagem.jpg)
+*Ilustração gerada por IA. Não usar como referência de construção.*
+
 **O que é:** a treliça de tubos que une tudo.
 
 1. Desenhe a lateral na mesa, em tamanho real, e pregue os blocos do gabarito.

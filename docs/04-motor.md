@@ -1,5 +1,8 @@
 # Motor
 
+![Motor de perto](../imagens/motor-de-perto.jpg)
+*Ilustração gerada por IA. Não usar como referência de construção.*
+
 ## 1. Por que este motor
 
 - É o que o projetista especifica para o Double Eagle: VW de 4 cilindros, 1835 cc, cerca de 60 hp.

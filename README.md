@@ -1,5 +1,8 @@
 # Ultraleve para uma pessoa, com motor VW a ar
 
+![O avião na pista](imagens/aviao-na-pista.jpg)
+*Ilustração gerada por IA. Não usar como referência de construção.*
+
 Manual em português para construir um **Double Eagle** com motor de Fusca ampliado para 1835 cc, para piloto de até 100 kg, operando a cerca de 900 m de altitude. Escrito para quem nunca construiu um avião.
 
 > ⚠️ **Projeto preliminar, não ensaiado.** Voar em aeronave experimental pode matar. Nada aqui está liberado para voo sem os planos originais, a revisão de um engenheiro habilitado, todos os ensaios e um piloto formado.
@@ -33,6 +36,7 @@ Os planos do avião têm direitos autorais e **não estão aqui**: compre em [le
 | `docs/` | Textos. **É aqui que se edita** |
 | `pdf/` | Gerado a partir de `docs/`. Não editar |
 | `desenhos/` | Gerado por `ferramentas/gerar_desenhos.py`. Não editar |
+| `imagens/` | Ilustrações geradas por IA, só para dar uma ideia do avião pronto |
 | `calculo/` | Programa de cálculo e seu resultado |
 | `ferramentas/` | Geradores de desenhos e PDFs |
 
